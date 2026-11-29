@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-11-29",
+  "seoTitle": "暗号資産デイリー分析 - 11月29日",
+  "seoDescription": "11月29日の暗号資産市場の地合いや主要トピックを分析。各コインの状況や注目プロジェクトの進捗を整理しました。",
+  "article": "## 1分で読める結論\n暗号資産市場は依然として弱含みであり、特にビットコインの価値に対する疑念が強まっています。主要なニュースとして、テザーがビットディアの株を追加購入し、ラトビア中央銀行がビットコインの準備計画に反対する姿勢を示しました。市場の関心は依然として金利上昇と関連しており、今後の動向に注目が集まります。\n\n## 今日の暗号資産市場の地合い\n暗号資産市場は全体的に弱気なトレンドが続いています。特にビットコインは、ベアマーケットにおけるその価値に疑問を持つ声が上がっています。米国のFRBが12月の利上げを約99％織り込んでいることも、市場の重荷となっています。\n\n## 今日の主要トピック3つ\n1. **ラトビア中央銀行がビットコイン準備計画に反対**: ビットコインのトークン化に関する慎重な姿勢が示され、規制の影響が懸念される。\n2. **テザーがビットディアの株を追加購入**: テザーは株価が87%下落したにもかかわらず、追加で1000万ドルを投じ、マイニング関連企業への信頼を示す。\n3. **ビットコインの価値に対する疑念**: デジタル資産のベテランたちがビットコインの価値について疑問を呈し、今後の市場動向に影響を与える可能性がある。\n\n## メインコインの整理\n- **ビットコイン (BTC)**: 現在の市場環境において、その価値は厳しく問われている。クジラの動向も注視されており、9〜11月に12万BTCが買い増しされた。\n- **イーサリアム (ETH)**: BTCに対する相対的な弱さが指摘され、ETH/BTCのペアが重要な長期レベルを下回った。\n\n## 個別プロジェクトの進捗\n- **ビットディア**: 株価が52週安値圏にあり、テザーが約16億円で株を買い増し。マイニング企業の動向が注目される。\n- **トランプ関連トークンWLFI**: 50%下落し、記録的な安値を記録。市場の反応が冷ややかで、さらなる動きに注意が必要。\n- **ブロックチェーンの量子耐性移行**: 東大生研とBGINがワークショップを開催予定で、今後の技術的進展が期待される。\n\n## 今日の要約から見える示唆\n市場は依然として不透明感が漂っており、特に金利上昇が暗号資産に与える影響が無視できない。ビットコインの価値に対する懐疑的な見方が広がる中、テザーの動きなどが市場に与える影響を見極める必要がある。\n\n## 次に確認すべきこと\n- FRBの金利決定が市場に与える影響を注視する。\n- テザーやビットディアの今後の動きを追い、マイニング業界のトレンドを分析する。\n- イーサリアムの相対的なパフォーマンスに関するデータを集め、価格動向を見守る。\n\n## 今日の結論\n暗号資産市場は引き続き厳しい環境に直面しており、特にビットコインに対する疑念が高まっています。今後の利上げや市場の動向を注視し、主要プロジェクトの進捗にも注意を払う必要があります。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（11/27）｜分離課税の提言・ グーグルのAI論文・BTC採掘の乗っ取りのまとめ",
+      "link": "https://coinpost.jp/?p=749694",
+      "pubDate": "Sun, 29 Nov 2026 09:25:27 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "pubDate": "Sat, 28 Nov 2026 19:06:11 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "pubDate": "Sat, 28 Nov 2026 16:01:54 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "pubDate": "Sat, 28 Nov 2026 13:02:18 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米FRB12月利上げ約99％織り込み、実質金利上昇はビットコインと株の重荷に",
+      "link": "https://coinpost.jp/?p=749892",
+      "pubDate": "Sat, 28 Nov 2026 20:00:49 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "月間7000億円超の取引高、コインベース提供のトークン化株式に高い需要",
+      "link": "https://coinpost.jp/?p=749888",
+      "pubDate": "Sat, 28 Nov 2026 19:00:20 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "pubDate": "Sat, 28 Nov 2026 09:32:51 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "株価が52週安値圏にあるマイニング大手ビットディア、テザーが約16億円で買い増し",
+      "link": "https://coinpost.jp/?p=749881",
+      "pubDate": "Sat, 28 Nov 2026 15:00:01 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "取引情報を保護するステーブルコイン決済、ミッドナイト・ファウンデーションなど3社が検討",
+      "link": "https://coinpost.jp/?p=749845",
+      "pubDate": "Sat, 28 Nov 2026 11:15:54 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "暗号技術が破られる噂、公表予定の研究成果は現行方式に「差し迫った脅威ではない」＝専門家",
+      "link": "https://coinpost.jp/?p=749829",
+      "pubDate": "Sat, 28 Nov 2026 09:40:33 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "BGINと東大生研、東京駒場でブロックチェーンの量子耐性移行に関するワークショップ開催へ",
+      "link": "https://coinpost.jp/?p=749865",
+      "pubDate": "Sat, 28 Nov 2026 09:30:44 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トランプ一族関連のワールド・リバティ、32億円相当のイーサリアム系資産を清算",
+      "link": "https://coinpost.jp/?p=749830",
+      "pubDate": "Sat, 28 Nov 2026 07:55:35 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "「押し目買い転換は異例」　ビットコインのクジラ、9〜11月で12万BTC超を買い増し",
+      "link": "https://coinpost.jp/?p=749831",
+      "pubDate": "Sat, 28 Nov 2026 07:05:37 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Ethereum Trails Bitcoin as ETH/BTC Breaks Below a Key Long-Term Level",
+      "link": "https://www.investing.com/analysis/ethereum-trails-bitcoin-as-ethbtc-breaks-below-a-key-longterm-level-200692474",
+      "pubDate": "Nov 27, 2026 21:44 GMT"
+    }
+  ]
+}
