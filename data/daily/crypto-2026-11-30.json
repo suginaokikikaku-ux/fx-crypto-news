@@ -1,0 +1,168 @@
+{
+  "type": "crypto",
+  "date": "2026-11-30",
+  "seoTitle": "暗号資産市場の最新動向と分析",
+  "seoDescription": "本日の暗号資産市場の地合いや主要トピックを分析し、次のステップを明確にします。",
+  "article": "## 1分で読める結論\n本日は、トランプ一族のWLFIトークンが急落し、市場全体に影響を及ぼしています。また、ロシアの暗号資産へのシフトが制裁の効果を示しており、主要コインの動きも注視が必要です。\n\n## 今日の暗号資産市場の地合い\n市場は全体的に弱気の傾向が強まっています。特にトランプ一族に関連するWLFIトークンが急落し、他のコインにも影響を与えています。投資家は慎重になっており、特に米国の金利上昇が影響を及ぼす可能性があります。\n\n## 今日の主要トピック3つ\n1. **WLFIトークンの急落**: トランプ一族のWLFIトークンが50％以上急落し、一時的にペッグを外れる事態が発生しました。\n2. **ロシアの暗号資産シフト**: ロシアが制裁回避のために暗号資産にシフトしていることが報告され、制裁の影響が顕在化しています。\n3. **ビットコインと金利の関係**: FRBの金利上昇がビットコインや株式市場に重荷となっており、投資家はその影響を警戒しています。\n\n## メインコインの整理\n- **ビットコイン**: ビットコインの価値に対する懸念が高まっており、特に金利の上昇が影響を及ぼすと見られています。\n- **イーサリアム**: 他の主要トークンと同様に、全体的な市場の影響を受けている状況です。\n\n## 個別プロジェクトの進捗\n- **WLFIトークン**: トランプ一族のWLFIトークンは急落し、過去の高値から著しく下落しています。\n- **ビットディア**: マイニング大手ビットディアは株価が低迷しており、テザーが戦略的に株を買い増しています。\n\n## 今日の要約から見える示唆\n現在の状況はトランプ一族のトークンの急落が市場全体に波及するリスクを示しています。特に、制裁や金利上昇が暗号資産市場に与える影響を注視する必要があります。\n\n## 次に確認すべきこと\n- WLFIトークンの動向とそれが他の暗号資産に与える影響を追跡する。\n- ロシアの暗号資産政策の進展をウォッチし、その影響を分析する。\n- FRBの金利決定とその結果が市場に与える影響を注意深く観察する。\n\n## 今日の結論\n市場は不安定な状況であり、トランプ一族のWLFIトークンの急落は投資家に警戒を促しています。今後の金利や制裁の影響を考慮しながら、慎重な判断が求められます。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トランプ一族のWLFIトークン急落、USD1も一時ペッグ外れ",
+      "link": "https://coinpost.jp/?p=749934",
+      "pubDate": "Mon, 30 Nov 2026 09:20:50 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "pubDate": "Sun, 29 Nov 2026 22:37:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Prediction market court moves will take some time: State of Crypto ",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "pubDate": "Sun, 29 Nov 2026 22:22:44 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "pubDate": "Sun, 29 Nov 2026 18:27:05 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "pubDate": "Sun, 29 Nov 2026 12:43:57 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（11/27）｜分離課税の提言・ グーグルのAI論文・BTC採掘の乗っ取りのまとめ",
+      "link": "https://coinpost.jp/?p=749694",
+      "pubDate": "Sun, 29 Nov 2026 09:25:27 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "pubDate": "Sat, 28 Nov 2026 19:06:11 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "pubDate": "Sat, 28 Nov 2026 16:01:54 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "pubDate": "Sat, 28 Nov 2026 13:02:18 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米FRB12月利上げ約99％織り込み、実質金利上昇はビットコインと株の重荷に",
+      "link": "https://coinpost.jp/?p=749892",
+      "pubDate": "Sat, 28 Nov 2026 20:00:49 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "月間7000億円超の取引高、コインベース提供のトークン化株式に高い需要",
+      "link": "https://coinpost.jp/?p=749888",
+      "pubDate": "Sat, 28 Nov 2026 19:00:20 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "pubDate": "Sat, 28 Nov 2026 09:32:51 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "株価が52週安値圏にあるマイニング大手ビットディア、テザーが約16億円で買い増し",
+      "link": "https://coinpost.jp/?p=749881",
+      "pubDate": "Sat, 28 Nov 2026 15:00:01 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "取引情報を保護するステーブルコイン決済、ミッドナイト・ファウンデーションなど3社が検討",
+      "link": "https://coinpost.jp/?p=749845",
+      "pubDate": "Sat, 28 Nov 2026 11:15:54 +0900"
+    }
+  ]
+}
