@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-03",
+  "seoTitle": "暗号資産市場の最新動向と注目プロジェクト",
+  "seoDescription": "暗号資産市場の地合いや主要コインの状態、個別プロジェクトの進捗を整理し、次に確認すべきことを明確にします。",
+  "article": "## 1分で読める結論\n暗号資産市場は、主にビットコインが60,000ドル近くで安定し、米国の金利上昇が影響を与えています。BinanceのCEOの謝罪や、SBIが支援するB2C2のニューヨークライセンス取得など、重要なニュースが報じられました。全体的に安定した動きが見られる中、特定のプロジェクトの進捗も注目されています。\n\n## 今日の暗号資産市場の地合い\n現在の市場は、ビットコインが60,000ドル近辺で推移し、米国の10年物国債利回りが5%を超えたことが影響しています。これにより、投資家のリスク回避姿勢が強まっていると考えられます。また、安定したコインの供給が横ばいの中、決済取引は45%増加しており、使用状況には明るい兆しが見えます。\n\n## 今日の主要トピック3つ\n1. **Binance CEOの謝罪**: テン氏が北朝鮮のハッキング事件に関する謝罪を行い、安全基金のタイムラインについては未定としています。\n2. **SBI支援のB2C2、ニューヨークライセンス取得**: B2C2がニューヨークでの暗号取引を拡大するためのライセンスを取得しました。\n3. **トークン化株式の進展**: AlpacaがFINRAの承認を受け、トークン化された株式を多くのブローカーやフィンテック企業に提供できる可能性があります。\n\n## メインコインの整理\n現在、ビットコインは60,000ドル前後で安定していますが、米国の金利上昇が影響し、投資家の動きが鈍化しています。他の主要コインについては、全体的に安定した価格推移が見られ、特にイーサリアムやリップルも注目されています。\n\n## 個別プロジェクトの進捗\n- **Binance**: CEOの謝罪が行われ、安全基金の設立についての不透明感が残ります。これにより、投資家の信頼に影響が出る可能性があります。\n- **B2C2**: SBIの支援を受けてニューヨークライセンスを取得し、暗号取引の拡大を目指します。\n- **Alpaca**: FINRAの承認を受け、トークン化株式を導入する方向で進展しています。\n\n## 今日の要約から見える示唆\n現在の市場は安定しているものの、金利の上昇がシステム全体に影響を及ぼす可能性があります。特にStablecoinの需要が高まる中、トークン化株式や新たな規制への適応が重要です。また、Binanceの問題は企業全体に影響を与える可能性があり、今後の動向に注視が必要です。\n\n## 次に確認すべきこと\n- Binanceの安全基金に関する進捗状況\n- B2C2のニューヨーク市場での活動の動向\n- Alpacaが提供するトークン化株式の受け入れ状況\n- 金利の動向とそれが暗号資産市場に与える影響\n\n## 今日の結論\n暗号資産市場は現在、ビットコインが60,000ドル近くで安定しているものの、米国の金利上昇が影響を与えています。BinanceやB2C2、Alpacaなどの企業の動きにも注目しつつ、次の市場の動向を見極めることが必要です。",
+  "meta": {
+    "sources": [
+      "CoinDesk",
+      "CoinPost",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "pubDate": "Wed, 02 Dec 2026 16:54:36 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "pubDate": "Wed, 02 Dec 2026 15:52:58 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "pubDate": "Wed, 02 Dec 2026 15:36:49 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "pubDate": "Wed, 02 Dec 2026 13:45:23 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "Fireblocks、ソフトフォーク不要の量子耐性ビットコイン送金方式を公開",
+      "link": "https://coinpost.jp/?p=750391",
+      "pubDate": "Wed, 02 Dec 2026 22:30:54 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "メタプラネット、2100ビットコイン出資で米スーパーリーグ子会社化完了",
+      "link": "https://coinpost.jp/?p=750415",
+      "pubDate": "Wed, 02 Dec 2026 22:10:40 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "pubDate": "Wed, 02 Dec 2026 13:09:40 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米民主党、トランプ一族の仮想通貨事業を追及　関連トークン急落で投資家損失も拡大",
+      "link": "https://coinpost.jp/?p=750327",
+      "pubDate": "Wed, 02 Dec 2026 22:00:02 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "pubDate": "Wed, 02 Dec 2026 12:33:53 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "pubDate": "Wed, 02 Dec 2026 12:09:21 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トークン化株式、取引の約3分の2は米市場の閉場中　グレースケール分析",
+      "link": "https://coinpost.jp/?p=750262",
+      "pubDate": "Wed, 02 Dec 2026 21:00:43 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "’Bitcoin Is Safe’ - Crypto’s Quantum Plan B Just Got Shakier",
+      "link": "https://www.investing.com/analysis/bitcoin-is-safe--cryptos-quantum-plan-b-just-got-shakier-200692717",
+      "pubDate": "Dec 02, 2026 11:11 GMT"
+    }
+  ]
+}
