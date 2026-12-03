@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-04",
+  "seoTitle": "暗号資産市場の最新動向と注目プロジェクト",
+  "seoDescription": "暗号資産市場の地合いや主要コインの動きを分析。注目プロジェクトの進捗と今後のポイントを整理しました。",
+  "article": "## 1分で読める結論\n今日の暗号資産市場では、量子技術に対する懸念が影響し、ビットコインが大幅に下落しました。一方、スタークネットは新チェーンの開発により急騰しました。\n\n## 今日の暗号資産市場の地合い\n全体的に市場は不安定な状況です。ビットコインは量子コンピュータによる暗号解読の脅威が再燃したため、投資家心理が悪化しています。その結果、主要な暗号資産が広く下落しています。\n\n## 今日の主要トピック3つ\n1. **スタークネットが新チェーン開発で急騰**: 量子コンピュータに耐える新しいチェーンの開発が発表され、価格が57％上昇しました。\n2. **ビットコインが急落**: 量子脅威に関する警告が影響し、ビットコインが14.5％下落しました。\n3. **仮想通貨関連株が下落**: 暗号技術への脅威が懸念され、仮想通貨関連株が全体的に下落しました。\n\n## メインコインの整理\n- **ビットコイン**: 量子コンピュータの脅威による影響を強く受け、大幅に下落しました。\n- **イーサリアム**: 具体的な価格の変動は示されていませんが、ビットコインの影響を受けていると考えられます。\n- **スタークネット**: 新たなチェーン開発により57％の価格上昇。\n\n## 個別プロジェクトの進捗\n- **スタークネット**: 量子コンピュータに耐える新チェーンの開発を発表。これにより大きな価格上昇が見られました。\n- **トランプ・メディア**: ビットコインの一部所有権を移転し、320億円の借り入れを行いました。\n- **ポリゴン**: 支払い機能の拡張を行い、競合Baseに対抗していますが、POLトークンには手数料が付加されていません。\n\n## 今日の要約から見える示唆\n市場全体が量子技術に対する警戒感から影響を受けていることが明確です。特に、ビットコインの動きが他の暗号資産にも波及しているため、関連するニュースには注意が必要です。\n\n## 次に確認すべきこと\n- 量子技術に関するさらなる研究や発表。\n- スタークネットの新チェーンの詳細とその影響。\n- ビットコインの反発の可能性と市場全体のトレンド。\n\n## 今日の結論\n今日の暗号資産市場は、量子コンピュータに対する懸念が強まる中で、ビットコインが大きく下落し、スタークネットが新たな開発により急騰しました。今後の市場動向を見守る必要があります。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "スタークネット（Starknet）一時57％高、量子コンピュータに耐える新チェーン開発へ",
+      "link": "https://coinpost.jp/?p=750623",
+      "pubDate": "Fri, 04 Dec 2026 06:15:32 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮想通貨関連株が下落、量子関連株は大幅高　暗号技術への脅威警戒で",
+      "link": "https://coinpost.jp/?p=750624",
+      "pubDate": "Fri, 04 Dec 2026 05:50:34 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "pubDate": "Thu, 03 Dec 2026 18:27:37 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "pubDate": "Thu, 03 Dec 2026 17:03:38 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "pubDate": "Thu, 03 Dec 2026 15:26:36 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "pubDate": "Thu, 03 Dec 2026 14:32:11 +0000"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin Plunges 14.5% Intraday as Quantum Threat Intensifies Pressure on",
+      "link": "https://www.investing.com/analysis/bitcoin-plunges-145-intraday-as-quantum-threat-intensifies-pressure-on-200692846",
+      "pubDate": "Dec 03, 2026 14:05 GMT"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin Plunges 12% Toward $52,000 as AI Encryption Fears Rattle Crypto Markets",
+      "link": "https://www.investing.com/analysis/bitcoin-plunges-12-toward-52000-as-ai-encryption-fears-rattle-crypto-markets-200692851",
+      "pubDate": "Dec 03, 2026 14:02 GMT"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Sequoia backs new crypto trading tech platform Twilight ",
+      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トランプ・メディア、一部のビットコイン所有権を移転　320億円借り入れ",
+      "link": "https://coinpost.jp/?p=750600",
+      "pubDate": "Thu, 03 Dec 2026 22:45:42 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "pubDate": "Thu, 03 Dec 2026 13:45:02 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トム・リー氏、2027年にビットコイン・イーサリアム最高値予想",
+      "link": "https://coinpost.jp/?p=750540",
+      "pubDate": "Thu, 03 Dec 2026 22:30:05 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ブラックロックETF、ストラテジーとストライブ優先株を約993億円保有",
+      "link": "https://coinpost.jp/?p=750537",
+      "pubDate": "Thu, 03 Dec 2026 22:00:36 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン年初来安値を更新、AIの暗号解読懸念が影響｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=749523",
+      "pubDate": "Thu, 03 Dec 2026 22:00:32 +0900"
+    }
+  ]
+}
