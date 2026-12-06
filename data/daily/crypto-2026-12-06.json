@@ -1,0 +1,168 @@
+{
+  "type": "crypto",
+  "date": "2026-12-06",
+  "seoTitle": "暗号資産市場の最新動向と分析",
+  "seoDescription": "ビットコインを含む暗号資産市場の最新の動向を分析し、今後の注目ポイントを解説します。",
+  "article": "## 1分で読める結論\n暗号資産市場はビットコインの価格変動に影響されつつ、FOMCやCPIの発表を見据えた慎重な地合いが続いている。投資家は今後の動向に注目しつつ、特に量子攻撃対策やETF申請などの進展を注視する必要がある。\n\n## 今日の暗号資産市場の地合い\n現在、ビットコインは840万円台で推移しており、暗号解読の懸念が市場に影響を与えている。来週のFOMCやCPIが控えていることから、投資家は慎重な姿勢を崩さず、市場の動向を見極めている。\n\n## 今日の主要トピック3つ\n1. **ビットコインの価格変動と市場の懸念**: ビットコインは840万円台で推移し、暗号解読懸念からの影響を受けている。  \n2. **トランプ・メディアによるビットコイン担保の追加**: ビットコイン急落を受けて、トランプ・メディアが40億円を担保として拠出した。  \n3. **フィデリティのETF申請**: 米フィデリティがNEARとハイパーリキッドの現物ETFをSECに申請したことで、関連市場に期待が広がる。\n\n## メインコインの整理\n- **ビットコイン**: 現在840万円台で推移し、暗号解読懸念が影響している。\n- **イーサリアム**: 現在の価格や動向に特筆すべき情報はなし。\n- **その他主要コイン**: 市場全体の地合いに従って動いているが、特にイーサリアムの動向は注視すべき。\n\n## 個別プロジェクトの進捗\n- **エスプレッソ**: 新しい量子攻撃対策を発表。ビットコインのセキュリティ強化に寄与する可能性がある。\n- **Lottura**: ブロックチェーンを利用した透明なグローバルロトを発表。暗号資産の利用拡大を示唆。\n- **F2Pool**: ビットコインの量子対策案を支持しており、マイニングプール内での動向が注目される。\n\n## 今日の要約から見える示唆\n市場はビットコインの価格変動に敏感であり、特に量子攻撃や規制の動きが影響を与えている。投資家は新たな技術や規制の動向を注視し、適切な行動を取るべきである。\n\n## 次に確認すべきこと\n- FOMCやCPIの発表後の市場反応を観察する。\n- フィデリティのETF申請の進展を確認し、暗号資産市場への影響を分析する。\n- エスプレッソの量子攻撃対策がどのように実用化されるかを追跡する。\n\n## 今日の結論\n暗号資産市場は今後の経済指標や技術的進展により変動が予想される。投資家はこれらの要因を考慮しながら、情報収集を続ける必要がある。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=750757",
+      "pubDate": "Sun, 06 Dec 2026 11:30:52 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ",
+      "link": "https://coinpost.jp/?p=750693",
+      "pubDate": "Sun, 06 Dec 2026 09:25:37 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "pubDate": "Sat, 05 Dec 2026 16:10:48 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "pubDate": "Sat, 05 Dec 2026 14:28:51 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米CFTC、公益に反する予測市場契約を上場不可とする判断基準を明文化",
+      "link": "https://coinpost.jp/?p=750876",
+      "pubDate": "Sat, 05 Dec 2026 18:00:29 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
+      "link": "https://coinpost.jp/?p=750875",
+      "pubDate": "Sat, 05 Dec 2026 16:00:27 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米民主党議員ら、OCCにトランプ一族WLFIの銀行免許承認保留を要請",
+      "link": "https://coinpost.jp/?p=750835",
+      "pubDate": "Sat, 05 Dec 2026 15:00:34 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表",
+      "link": "https://coinpost.jp/?p=750849",
+      "pubDate": "Sat, 05 Dec 2026 14:00:02 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請",
+      "link": "https://coinpost.jp/?p=750874",
+      "pubDate": "Sat, 05 Dec 2026 13:25:25 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "採掘プール大手F2Pool、ビットコインの量子対策案を支持",
+      "link": "https://coinpost.jp/?p=750850",
+      "pubDate": "Sat, 05 Dec 2026 13:00:04 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "pubDate": "Sat, 05 Dec 2026 02:11:09 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000"
+    }
+  ]
+}
