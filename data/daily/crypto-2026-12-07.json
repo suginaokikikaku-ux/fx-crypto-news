@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-07",
+  "seoTitle": "今日の暗号資産市場の動向まとめ",
+  "seoDescription": "最新の暗号資産市場の地合い、主要トピック、個別プロジェクトの進捗を解説し、次に確認すべきポイントを整理しました。",
+  "article": "## 1分で読める結論\n今日の暗号資産市場は、量子暗号への対応や規制の影響を受けて不安定な様相を呈しています。リミックスポイントがビットコインを追加購入した一方で、米NSAの規制案やAIによる脅威が注目されているため、次の動向を注視する必要があります。\n\n## 今日の暗号資産市場の地合い\n市場全体は、量子暗号対策や規制関連のニュースにより不安定な地合いです。特に、米NSAがAIを活用した暗号解読研究の規制を検討していることが報じられ、投資家の間に懸念が広がっています。また、ビットコインの価格も影響を受けており、840万円台での推移が続いています。\n\n## 今日の主要トピック3つ\n1. **クラーケン親会社ペイワード、米連邦信託銀行設立の条件付き承認を取得**: ペイワードの動きは、暗号資産への信頼を高める可能性を持つが、実際の影響は今後の動向を見守る必要がある。\n2. **Sui、米NSAの勧告受け耐量子暗号への対応計画を加速**: Suiの対応は、他のプロジェクトにも影響を与える可能性があり、今後の進捗が重要。\n3. **リミックスポイント、BTC追加購入**: 10億円分のビットコインを追加購入したことで、同社の戦略が注目される。\n\n## メインコインの整理\n- **ビットコイン**: 現在840万円台で推移。AIによる暗号解読懸念が影響している。リミックスポイントがBTCを追加購入したが、市場の不安定さが続いている。\n- **XRP**: バンク・オブ・アメリカがXRPレジャーのNFTに関する特許を取得したことで、今後の発展が期待される。\n\n## 個別プロジェクトの進捗\n- **リミックスポイント**: 10億円で127.5BTCを追加購入。投資家に対する強気な姿勢を示しており、今後の市場動向に影響を与えるか注視する必要がある。\n- **Sui**: 米NSAの勧告を受け、耐量子暗号への対応を加速中。これは、業界全体に影響を与える可能性があるため、進捗をウォッチすることが重要。\n\n## 今日の要約から見える示唆\n市場は量子暗号やAIの脅威に対する対応が進んでいるが、その影響で短期的な不安定さが続く見込み。リミックスポイントの動きは、ビットコインの価値を支える要因となる可能性がある。\n\n## 次に確認すべきこと\n- 米NSAの規制案の進展状況と、これが業界に与える影響。\n- Suiの耐量子暗号対応の具体的な進展。\n- リミックスポイントの追加購入が市場全体に与える影響の動向。\n\n## 今日の結論\n暗号資産市場は量子暗号とAIの脅威に対する対応が進む中で不安定な動きが続いています。リミックスポイントのビットコイン追加購入は注目されるが、全体的な地合いは慎重に見守る必要があります。",
+  "meta": {
+    "sources": [
+      "あたらしい経済",
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "クラーケン親会社ペイワード、米連邦信託銀行設立の条件付き承認を取得",
+      "link": "https://www.neweconomy.jp/posts/632977",
+      "pubDate": "Mon, 07 Dec 2026 02:42:18 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "Sui、米NSAの勧告受け耐量子暗号への対応計画を加速",
+      "link": "https://www.neweconomy.jp/posts/632969",
+      "pubDate": "Mon, 07 Dec 2026 02:35:47 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "リミックスポイント、BTC下落局面で10億円分のビットコイン追加購入。約7カ月ぶり",
+      "link": "https://www.neweconomy.jp/posts/632961",
+      "pubDate": "Mon, 07 Dec 2026 02:02:07 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "リミックスポイント、10億円でビットコイン127.5BTC追加購入",
+      "link": "https://coinpost.jp/?p=750937",
+      "pubDate": "Mon, 07 Dec 2026 11:00:49 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米NSA、AI活用の暗号研究に広範な規制を検討か",
+      "link": "https://www.neweconomy.jp/posts/632952",
+      "pubDate": "Mon, 07 Dec 2026 01:40:55 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米NSA、AIの暗号解読研究に規制案　グーグルなど3社が研究停止＝報道",
+      "link": "https://coinpost.jp/?p=750924",
+      "pubDate": "Mon, 07 Dec 2026 10:20:37 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開",
+      "link": "https://www.neweconomy.jp/posts/632938",
+      "pubDate": "Mon, 07 Dec 2026 01:18:12 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "アンソロピックとオープンAI、暗号技術の一部に脆弱性発見　2027年前半までにPQC移行目指す　",
+      "link": "https://coinpost.jp/?p=750917",
+      "pubDate": "Mon, 07 Dec 2026 09:40:13 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "金融庁、監査法人やまぶきを処分　暗号資産償還型社債の評価で不備",
+      "link": "https://coinpost.jp/?p=750910",
+      "pubDate": "Mon, 07 Dec 2026 09:00:52 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "バンク・オブ・アメリカ、XRPレジャーのNFTで本人確認する特許を取得",
+      "link": "https://coinpost.jp/?p=750907",
+      "pubDate": "Mon, 07 Dec 2026 08:30:39 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン耐量子化、1月末に提案へ　バック氏「重い作業はすでに終わった」",
+      "link": "https://coinpost.jp/?p=750903",
+      "pubDate": "Mon, 07 Dec 2026 08:00:56 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "セイラー氏、ビットコイン量子対策の3段階を提示　コイン凍結は支持せず",
+      "link": "https://coinpost.jp/?p=750899",
+      "pubDate": "Mon, 07 Dec 2026 07:17:59 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto ",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=750757",
+      "pubDate": "Sun, 06 Dec 2026 11:30:52 +0900"
+    }
+  ]
+}

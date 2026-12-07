@@ -1,5 +1,131 @@
 [
   {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "クラーケン親会社ペイワード、米連邦信託銀行設立の条件付き承認を取得",
+    "link": "https://www.neweconomy.jp/posts/632977",
+    "pubDate": "Mon, 07 Dec 2026 02:42:18 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "Sui、米NSAの勧告受け耐量子暗号への対応計画を加速",
+    "link": "https://www.neweconomy.jp/posts/632969",
+    "pubDate": "Mon, 07 Dec 2026 02:35:47 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "リミックスポイント、BTC下落局面で10億円分のビットコイン追加購入。約7カ月ぶり",
+    "link": "https://www.neweconomy.jp/posts/632961",
+    "pubDate": "Mon, 07 Dec 2026 02:02:07 +0000"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "リミックスポイント、10億円でビットコイン127.5BTC追加購入",
+    "link": "https://coinpost.jp/?p=750937",
+    "pubDate": "Mon, 07 Dec 2026 11:00:49 +0900"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "米NSA、AI活用の暗号研究に広範な規制を検討か",
+    "link": "https://www.neweconomy.jp/posts/632952",
+    "pubDate": "Mon, 07 Dec 2026 01:40:55 +0000"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "米NSA、AIの暗号解読研究に規制案　グーグルなど3社が研究停止＝報道",
+    "link": "https://coinpost.jp/?p=750924",
+    "pubDate": "Mon, 07 Dec 2026 10:20:37 +0900"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開",
+    "link": "https://www.neweconomy.jp/posts/632938",
+    "pubDate": "Mon, 07 Dec 2026 01:18:12 +0000"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "アンソロピックとオープンAI、暗号技術の一部に脆弱性発見　2027年前半までにPQC移行目指す　",
+    "link": "https://coinpost.jp/?p=750917",
+    "pubDate": "Mon, 07 Dec 2026 09:40:13 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "金融庁、監査法人やまぶきを処分　暗号資産償還型社債の評価で不備",
+    "link": "https://coinpost.jp/?p=750910",
+    "pubDate": "Mon, 07 Dec 2026 09:00:52 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "バンク・オブ・アメリカ、XRPレジャーのNFTで本人確認する特許を取得",
+    "link": "https://coinpost.jp/?p=750907",
+    "pubDate": "Mon, 07 Dec 2026 08:30:39 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットコイン耐量子化、1月末に提案へ　バック氏「重い作業はすでに終わった」",
+    "link": "https://coinpost.jp/?p=750903",
+    "pubDate": "Mon, 07 Dec 2026 08:00:56 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "セイラー氏、ビットコイン量子対策の3段階を提示　コイン凍結は支持せず",
+    "link": "https://coinpost.jp/?p=750899",
+    "pubDate": "Mon, 07 Dec 2026 07:17:59 +0900"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto ",
+    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
+    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000"
+  },
+  {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
@@ -22,7 +148,7 @@
     "category": "crypto",
     "market": "global",
     "lang": "en",
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
     "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
     "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000"
   },
@@ -108,51 +234,6 @@
     "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
-    "link": "https://coinpost.jp/?p=750875",
-    "pubDate": "Sat, 05 Dec 2026 16:00:27 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "米民主党議員ら、OCCにトランプ一族WLFIの銀行免許承認保留を要請",
-    "link": "https://coinpost.jp/?p=750835",
-    "pubDate": "Sat, 05 Dec 2026 15:00:34 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表",
-    "link": "https://coinpost.jp/?p=750849",
-    "pubDate": "Sat, 05 Dec 2026 14:00:02 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請",
-    "link": "https://coinpost.jp/?p=750874",
-    "pubDate": "Sat, 05 Dec 2026 13:25:25 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "採掘プール大手F2Pool、ビットコインの量子対策案を支持",
-    "link": "https://coinpost.jp/?p=750850",
-    "pubDate": "Sat, 05 Dec 2026 13:00:04 +0900"
-  },
-  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -171,24 +252,6 @@
     "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI",
-    "link": "https://coinpost.jp/?p=750830",
-    "pubDate": "Sat, 05 Dec 2026 10:15:43 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定",
-    "link": "https://coinpost.jp/?p=750821",
-    "pubDate": "Sat, 05 Dec 2026 09:55:33 +0900"
-  },
-  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -196,24 +259,6 @@
     "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
     "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
     "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-    "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-    "pubDate": "Fri, 04 Dec 2026 23:51:40 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-    "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-    "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000"
   },
   {
     "source": "Investing",
@@ -502,51 +547,6 @@
     "title": "ソラナ、SHA-512の組み込み機能を有効化。プログラム内の署名検証を効率化",
     "link": "https://www.neweconomy.jp/posts/632676",
     "pubDate": "Fri, 04 Dec 2026 07:02:20 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "スイス中銀、イーサリアムなどでのホールセールCBDC発行に関する研究論文を公開",
-    "link": "https://www.neweconomy.jp/posts/632637",
-    "pubDate": "Fri, 04 Dec 2026 06:43:54 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ビットマインのトム・リー会長、約16カ月ぶりにBMNR株を市場購入",
-    "link": "https://www.neweconomy.jp/posts/632629",
-    "pubDate": "Fri, 04 Dec 2026 06:38:52 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ブロックチェーンドットコム、シンガポールのガルフ銀行と提携。米ドルを24時間即時精算",
-    "link": "https://www.neweconomy.jp/posts/632620",
-    "pubDate": "Fri, 04 Dec 2026 06:27:21 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "エイプチェーンで脆弱性悪用、約987万ドル相当のAPE流出",
-    "link": "https://www.neweconomy.jp/posts/632613",
-    "pubDate": "Fri, 04 Dec 2026 06:23:16 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ANAPが「Project SNaP」始動、保有ビットコインでディープテック支援",
-    "link": "https://www.neweconomy.jp/posts/632604",
-    "pubDate": "Fri, 04 Dec 2026 06:19:27 +0000"
   },
   {
     "source": "Investing",
