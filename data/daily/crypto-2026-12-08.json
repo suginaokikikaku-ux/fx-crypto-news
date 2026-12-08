@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-08",
+  "seoTitle": "暗号資産市場動向と注目プロジェクトの進捗",
+  "seoDescription": "暗号資産市場の地合いや主要コインの動向、個別プロジェクトの最新情報を整理し、次に見るべきポイントを解説します。",
+  "article": "## 1分で読める結論\n\n最近の暗号資産市場は、ビットコインを含む主要コインの価格変動が目立ち、特に量子耐性技術やトークン化の進展が注目されています。市場全体としては、機関投資家の関与が増し、規制の動きも影響を与えています。\n\n## 今日の暗号資産市場の地合い\n\n今日の市場は、主に規制関連のニュースや機関投資家の動きが影響を与えています。特に量子攻撃への対策や、トークン化技術の進展が重要なテーマとなっています。また、米国の利上げに関する懸念が市場を揺さぶっています。\n\n## 今日の主要トピック3つ\n1. **量子耐性技術の進展**: ビットコインのセルフ防御策が提案され、量子攻撃に対する関心が高まっている。\n2. **トークン化の進展**: 英ロイズ銀行がトークン化預金に対応したウォレットを提供し、SBIがトークン化証券決済基盤に出資。\n3. **機関投資家の動向**: ブラックロックを含む9社がビットコインの耐量子対応計画を支持。\n\n## メインコインの整理\n\n- **ビットコイン (BTC)**: 価格の変動が続く中、量子耐性技術への関心が高まり、機関投資家からの支持を受けている。\n- **イーサリアム (ETH)**: ビットマインが追加取得を行い、総保有量が610万ETHを超える。\n- **XRP**: バンクオブアメリカがXRPレジャー上でのNFTを利用した本人認証の特許を取得し、実用化への期待が高まる。\n\n## 個別プロジェクトの進捗\n\n- **Abu Dhabiのdroplinked**: アバランチ上で越境貿易金融インフラを立ち上げ、新たなビジネスチャンスを提供。\n- **ICE傘下の米先物取引所**: 暗号資産先物の証拠金にUSDCを受け入れる方針を発表し、取引の流動性向上が期待される。\n- **ジーキャッシュ**: 量子攻撃に耐えるアドレスをテスト公開予定。これはプライバシーとセキュリティの面で重要な進展。\n\n## 今日の要約から見える示唆\n\n量子耐性技術やトークン化の進展は、今後の市場において重要なテーマとなります。特に、機関投資家の関与が進むことで、暗号資産の信頼性が高まり、長期的な成長が見込まれます。規制の動向も引き続き注視する必要があります。\n\n## 次に確認すべきこと\n\n1. 量子耐性技術の進展に関する具体的な動き。\n2. トークン化関連のプロジェクトの進展と市場反応。\n3. 規制の動きとその影響、市場心理への影響。\n\n## 今日の結論\n\n暗号資産市場は、量子耐性技術やトークン化の進展により新たな局面を迎えています。市場全体の地合いが改善されつつある中、今後の動向を注視することが重要です。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "あたらしい経済",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介",
+      "link": "https://coinpost.jp/?p=751060",
+      "pubDate": "Tue, 08 Dec 2026 16:30:36 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
+      "link": "https://www.neweconomy.jp/posts/633495",
+      "pubDate": "Tue, 08 Dec 2026 07:26:15 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "アブダビのdroplinked、アバランチ上で越境貿易金融インフラ立ち上げ",
+      "link": "https://www.neweconomy.jp/posts/633481",
+      "pubDate": "Tue, 08 Dec 2026 07:19:25 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "英ロイズ銀行、トークン化預金・MMF対応ウォレット提供開始、FCA登録も",
+      "link": "https://www.neweconomy.jp/posts/633474",
+      "pubDate": "Tue, 08 Dec 2026 07:15:02 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "SBI、欧州のトークン化証券決済基盤「Seturion」に出資",
+      "link": "https://www.neweconomy.jp/posts/633466",
+      "pubDate": "Tue, 08 Dec 2026 07:06:18 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米DTCCとブロードリッジ、トークン化株式のオンチェーンでの議決権行使に向け協業",
+      "link": "https://www.neweconomy.jp/posts/633457",
+      "pubDate": "Tue, 08 Dec 2026 06:59:51 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ブラックロックなど9社、ビットコイン開発者らの耐量子対応計画を支持",
+      "link": "https://www.neweconomy.jp/posts/633426",
+      "pubDate": "Tue, 08 Dec 2026 06:46:15 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "金融庁、暗号資産関連の監査不備で監査法人やまぶきを処分",
+      "link": "https://www.neweconomy.jp/posts/633419",
+      "pubDate": "Tue, 08 Dec 2026 06:41:36 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ストラテジーがビットコイン追加購入、500BTCを約39億円で購入",
+      "link": "https://www.neweconomy.jp/posts/633411",
+      "pubDate": "Tue, 08 Dec 2026 06:37:16 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ジーキャッシュ、量子攻撃に耐えるアドレスを約48時間以内にテスト公開",
+      "link": "https://coinpost.jp/?p=751083",
+      "pubDate": "Tue, 08 Dec 2026 15:00:49 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "バンクオブアメリカ、XRPレジャー上のNFTを本人認証に使う特許取得",
+      "link": "https://www.neweconomy.jp/posts/633388",
+      "pubDate": "Tue, 08 Dec 2026 05:43:44 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "pubDate": "Tue, 08 Dec 2026 05:29:43 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットマインがイーサリアムを8623ETH追加取得、総保有量610万ETH超に",
+      "link": "https://www.neweconomy.jp/posts/633364",
+      "pubDate": "Tue, 08 Dec 2026 05:28:25 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "pubDate": "Tue, 08 Dec 2026 05:21:11 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "pubDate": "Tue, 08 Dec 2026 04:02:52 +0000"
+    }
+  ]
+}
