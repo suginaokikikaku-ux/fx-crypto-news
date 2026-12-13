@@ -1,0 +1,168 @@
+{
+  "type": "crypto",
+  "date": "2026-12-13",
+  "seoTitle": "暗号資産市場の現状と注目プロジェクトの進捗",
+  "seoDescription": "今日の暗号資産市場の地合いや主要コインの状態、個別プロジェクトの進捗をまとめました。次に確認すべきポイントも解説します。",
+  "article": "## 1分で読める結論\n今日の暗号資産市場は、ビットコインを中心に軟調な動きが続いており、技術的な懸念や市場の不安定要因が影響している。特に量子リスクやAI技術による暗号解読の懸念が浮上しており、これが市場全体に影を落としている。個別プロジェクトではBN254の安全性低下が注目されている。\n\n## 今日の暗号資産市場の地合い\n市場全体は弱気な雰囲気が続いており、ビットコインの価格が上昇幅を失い、投資家は慎重な姿勢を見せている。米国株の取引時間延長やクリスマス休暇を控えた警戒感も影響し、流動性が低下しているとみられる。量子対策やAIリスクが引き続き焦点となっている。\n\n## 今日の主要トピック3つ\n1. **ビットコイン供給量の移動**：量子リスクへの懸念から、ビットコインの供給量の3％以上が新しいアドレスに移動。\n2. **BN254のセキュリティ問題**：イーサリアム保有者はBN254の安全性低下に注意が必要。具体的な対策についての議論が広がっている。\n3. **ビットコインのAIリスク**：ビル・ゲイツの発言が注目されており、AIによる暗号技術の破壊可能性について業界内で意見が分かれている。\n\n## メインコインの整理\n- **ビットコイン**：現在、軟調な価格推移。特に量子対策とAIリスクが影響している。\n- **イーサリアム**：BN254のセキュリティ問題が浮上し、保有者に影響を及ぼす可能性がある。\n- **その他の主要コイン**：市場全体が不安定な中で、影響を受けやすい状況。\n\n## 個別プロジェクトの進捗\n- **BN254**：安全性が低下しており、イーサリアムの保有者には具体的な対策が求められている。\n- **Bitcoin Staking Pioneer Babylon**：Krakenの撤退により、預金が92%減少する事態に。市場の信頼性が問われている。\n\n## 今日の要約から見える示唆\n市場は量子リスクとAI技術の影響を受けており、特にビットコインやイーサリアムの動向に注目が集まっている。投資家はこれらのリスクを意識した上での判断が求められる。\n\n## 次に確認すべきこと\n1. **量子リスクに対する具体的な対策**：特にBN254の対応策や他プロジェクトの進展。\n2. **AI技術による暗号解読の進展**：業界リーダーの意見や研究成果。\n3. **市場の流動性の変化**：米国株の動きやクリスマス休暇に伴う影響。\n\n## 今日の結論\n暗号資産市場は不安定な状況が続いており、特にビットコインとイーサリアムに関連するリスクが高まっている。投資家はこれらの動向を注視し、次のアクションを検討する必要がある。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "『BN254』の安全性低下とは？　イーサリアム保有者は何をすべきか",
+      "link": "https://coinpost.jp/?p=751954",
+      "pubDate": "Sun, 13 Dec 2026 14:00:47 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=751853",
+      "pubDate": "Sun, 13 Dec 2026 11:30:10 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（12/11）｜量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
+      "link": "https://coinpost.jp/?p=751709",
+      "pubDate": "Sun, 13 Dec 2026 09:25:43 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=751965",
+      "pubDate": "Sun, 13 Dec 2026 09:10:57 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "pubDate": "Sat, 12 Dec 2026 17:43:48 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "pubDate": "Sat, 12 Dec 2026 16:55:48 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+      "link": "https://coinpost.jp/?p=751946",
+      "pubDate": "Sat, 12 Dec 2026 21:00:55 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
+      "link": "https://coinpost.jp/?p=751916",
+      "pubDate": "Sat, 12 Dec 2026 18:00:22 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "コインベースのステーキングは「証券に該当せず」、米州の行政審理局が判断",
+      "link": "https://coinpost.jp/?p=751932",
+      "pubDate": "Sat, 12 Dec 2026 16:00:41 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？",
+      "link": "https://coinpost.jp/?p=751926",
+      "pubDate": "Sat, 12 Dec 2026 13:55:29 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案",
+      "link": "https://coinpost.jp/?p=751927",
+      "pubDate": "Sat, 12 Dec 2026 11:40:31 +0900"
+    }
+  ]
+}
