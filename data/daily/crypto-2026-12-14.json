@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-14",
+  "seoTitle": "暗号資産市場の最新動向と注目プロジェクト",
+  "seoDescription": "最新の暗号資産市場の地合いと主要コインの動向、注目プロジェクトの進捗を分析し、今後のトレンドを探ります。",
+  "article": "## 1分で読める結論\n暗号資産市場は反発の兆しを見せるものの、米FOMCとCPIの発表を控えた不安定な状況が続いています。特にビットコインは急激な売りに直面しており、アルトコインへの資金流入が注目されます。特定のプロジェクトでは提携や実証実験が進行中です。\n\n## 今日の暗号資産市場の地合い\n今日の暗号資産市場は、ビットコインとアルトコインの両方で反発の兆しを見せていますが、米国のFOMCとCPI発表を控えており、投資家の心理は依然として慎重です。特に、ビットコインは過去の急落を受けて売り圧力が強い一方、アルトコインには資金流入が見られます。全体的には、ボラティリティが高い状態が続いています。\n\n## 今日の主要トピック3つ\n1. **ビットコインの急激な売り**: ビットコインは週間下落率が22.5%に達し、FTX破綻の影響を超えています。これにより、トレーダーの間で不安が広がっています。\n2. **SBIと韓国Kbankの提携**: SBIは韓国のKbankとともに、ステーブルコインを活用した送金・決済の基本合意を発表しました。これにより、実証実験が進行中です。\n3. **グレースケールの展開予測**: グレースケールは、2027年にハイパーリキッドなサービスを米国で展開する計画を発表しました。これにより、投資家の関心が集まる可能性があります。\n\n## メインコインの整理\n- **ビットコイン (BTC)**: 価格は急落し、週間下落率は22.5%。特に先週のFOMC後の動きに注目が集まっています。\n- **イーサリアム (ETH)**: 現在のところ、ビットコインと同様にボラティリティが高く、資金流入が見られますが、具体的な数値は報告されていません。\n- **その他のアルトコイン**: アーサー・ヘイズが4銘柄への投資拡大を発表し、アルトコイン市場への関心が高まっています。\n\n## 個別プロジェクトの進捗\n- **SBIとKbank**: ステーブルコインを利用した送金・決済に関する実証実験を進めており、今後の進展に期待が寄せられています。\n- **松屋銀座での実証実験**: USDCとJPYCを用いたステーブルコイン決済の実証が開始され、今後の決済手段としての普及が見込まれます。\n\n## 今日の要約から見える示唆\n市場全体がFOMCとCPIの発表を控えた不安定な状況である一方、特定のプロジェクトや提携が進んでおり、実用化に向けた動きが活発化しています。ビットコインの動向には引き続き注意が必要ですが、アルトコイン市場にも資金が流入しているため、広範な視点が求められます。\n\n## 次に確認すべきこと\n- 米国のFOMCおよびCPI発表の結果とその市場への影響。\n- SBIとKbankの提携に関する具体的な進捗。\n- アルトコインの資金流入の動向を把握するためのデータ収集。\n\n## 今日の結論\n暗号資産市場は依然としてボラティリティが高い状況にありますが、特定のプロジェクトの進展が市場に新たな息吹をもたらす可能性があります。投資家は引き続き市場の動向を注視し、次のステップを見極める必要があります。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk",
+      "あたらしい経済"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ヨーロピアン× Joe Takayama「トレーダーが語るビットコイン市場の10年とこれから」",
+      "link": "https://coinpost.jp/?p=749912",
+      "pubDate": "Mon, 14 Dec 2026 18:40:29 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+      "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+      "pubDate": "Mon, 14 Dec 2026 09:14:58 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコインなど暗号資産市場、買い戻しで反発もFOMCと米CPI通過後は週後半に売りが強まる（仮想通貨市場レポート 12/14 号）",
+      "link": "https://www.neweconomy.jp/features/sbivct/634560",
+      "pubDate": "Mon, 14 Dec 2026 08:47:08 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "グレースケール、ハイパーリキッドの米国展開を2027年と予測",
+      "link": "https://www.neweconomy.jp/posts/634584",
+      "pubDate": "Mon, 14 Dec 2026 08:09:18 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
+      "link": "https://www.neweconomy.jp/posts/634577",
+      "pubDate": "Mon, 14 Dec 2026 07:57:10 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+      "pubDate": "Mon, 14 Dec 2026 07:54:15 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮説によるエンジニアの試算「アンソロピックの発見にビットコインは影響受けない可能性」",
+      "link": "https://coinpost.jp/?p=752039",
+      "pubDate": "Mon, 14 Dec 2026 16:00:16 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米FDIC、ジーニアス法実施の最終規則を承認、銀行子会社によるステーブルコイン発行へ",
+      "link": "https://www.neweconomy.jp/posts/634556",
+      "pubDate": "Mon, 14 Dec 2026 06:32:07 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン週間下落率22.5％、FTX破綻週を上回る＝グラスノード",
+      "link": "https://coinpost.jp/?p=752032",
+      "pubDate": "Mon, 14 Dec 2026 15:30:08 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "pubDate": "Mon, 14 Dec 2026 06:29:54 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "アーサー・ヘイズ、アルトコイン4銘柄への投資拡大、FRBの資金供給再開計画を受け",
+      "link": "https://www.neweconomy.jp/posts/634552",
+      "pubDate": "Mon, 14 Dec 2026 06:25:36 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン取引所入金アドレス、7月の2倍に　量子懸念が背景か＝アナリスト",
+      "link": "https://coinpost.jp/?p=752017",
+      "pubDate": "Mon, 14 Dec 2026 15:00:01 +0900"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
+      "link": "https://www.neweconomy.jp/posts/634540",
+      "pubDate": "Mon, 14 Dec 2026 05:48:36 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "pubDate": "Mon, 14 Dec 2026 05:16:13 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "SBIのエバーノース出資、株価下落で約6割の含み損に",
+      "link": "https://www.neweconomy.jp/posts/634533",
+      "pubDate": "Mon, 14 Dec 2026 05:08:36 +0000"
+    }
+  ]
+}
