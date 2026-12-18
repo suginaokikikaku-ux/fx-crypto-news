@@ -1,0 +1,170 @@
+{
+  "type": "crypto",
+  "date": "2026-12-18",
+  "seoTitle": "暗号資産市場の最新動向と注目プロジェクト",
+  "seoDescription": "暗号資産市場の最新ニュースを整理。主要コインの動向や個別プロジェクトの進捗、今後の注目点を解説。",
+  "article": "## 1分で読める結論\n最近の暗号資産市場は量子コンピュータによる脅威への対策が注目されています。特にビットコインやイーサリアムのセキュリティ強化が進行中で、関連するプロジェクトの進捗が重要な焦点です。盗難事件や取引所の問題も影響を及ぼしています。\n\n## 今日の暗号資産市場の地合い\n市場全体はナーバスな状態にあり、特に量子コンピュータの脅威が懸念されています。JPモルガンの分析によると、ビットコインは「極端な弱気水準」にあるとされ、投資家の心理に影響を与えています。取引所やプロジェクトはこの不安定な環境に適応しようとしています。\n\n## 今日の主要トピック3つ\n1. **ジーケーシンクの新ガバナンス導入**: トークン保有者の承認を不要とする新しいガバナンスを導入することで、プロトコルの柔軟性を向上。\n2. **仮想通貨盗難の増加**: 2026年の仮想通貨盗難の額が過去最高の1.6兆円を超え、その約8割が北朝鮮系によるものとされる。\n3. **量子コンピュータ対策の進展**: バイナンスが量子コンピュータ対策の工程表を公表し、業界全体でのセキュリティ強化が進行中。\n\n## メインコインの整理\n- **ビットコイン**: 現在「極端な弱気水準」とされ、最近の売却活動も影響している。\n- **イーサリアム**: ブロックチェーンのリスク評価で最低リスクとされ、ETFフローに注目が集まる。\n- **ソラナ**: 量子対策の資産保護と巻き戻し防止を2027年2月に前倒し実施予定。\n\n## 個別プロジェクトの進捗\n- **ジーケーシンク**: 新しいガバナンスモデルを導入し、プロトコルの運営を効率化。\n- **XRPレジャー**: 4つの量子対策技術をテストネットで稼働開始。\n- **CoinbaseのBase**: AaveやUniswapなど31のプロジェクトと連携し、量子脅威への対策を強化。\n\n## 今日の要約から見える示唆\n暗号資産市場では、セキュリティ対策の強化が喫緊の課題となっており、特に量子コンピュータへの対応が重要視されています。また、盗難事件の増加は市場全体に対する信頼を揺るがしかねない要因です。\n\n## 次に確認すべきこと\n- 量子コンピュータ対策を実施するプロジェクトの進捗状況。\n- 盗難事件に対する業界の対応策や新たな規制の動き。\n- トークン保有者の承認が不要となったジーケーシンクの新ガバナンスモデルの影響。\n\n## 今日の結論\n市場は量子コンピュータの脅威に敏感に反応しており、各プロジェクトのセキュリティ対策が注目されています。今後の動向に注視することが必要です。",
+  "meta": {
+    "sources": [
+      "あたらしい経済",
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ジーケーシンク、プロトコルのアップグレードにトークン保有者の承認を不要とする新ガバナンス導入",
+      "link": "https://www.neweconomy.jp/posts/635558",
+      "pubDate": "Fri, 18 Dec 2026 01:22:22 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "2026年の仮想通貨盗難、過去最高の1.6兆円超　北朝鮮系が約8割＝分析",
+      "link": "https://coinpost.jp/?p=752717",
+      "pubDate": "Fri, 18 Dec 2026 10:00:38 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "バイナンス、量子コンピュータ対策の工程表を公表",
+      "link": "https://coinpost.jp/?p=752681",
+      "pubDate": "Fri, 18 Dec 2026 09:20:50 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "iPhone向けマルウェア、MetamaskやPhantomなど150超の仮想通貨ウォレットが標的",
+      "link": "https://coinpost.jp/?p=752682",
+      "pubDate": "Fri, 18 Dec 2026 09:05:09 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却",
+      "link": "https://coinpost.jp/?p=752700",
+      "pubDate": "Fri, 18 Dec 2026 08:55:04 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ソラナ、量子対策の資産保護と巻き戻し防止の導入目標を2027年2月に前倒し",
+      "link": "https://coinpost.jp/?p=752683",
+      "pubDate": "Fri, 18 Dec 2026 07:55:11 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "XRPレジャー、4つの量子対策技術をテストネットで稼働",
+      "link": "https://coinpost.jp/?p=752684",
+      "pubDate": "Fri, 18 Dec 2026 07:02:13 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "pubDate": "Thu, 17 Dec 2026 21:47:02 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "「イーサリアムが最低リスク」、米S&Pがブロックチェーン4種のリスクを評価",
+      "link": "https://coinpost.jp/?p=752685",
+      "pubDate": "Fri, 18 Dec 2026 06:45:15 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security",
+      "link": "https://www.investing.com/analysis/ethereums-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security-200693808",
+      "pubDate": "Dec 17, 2026 21:30 GMT"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
+      "link": "https://coinpost.jp/?p=752686",
+      "pubDate": "Fri, 18 Dec 2026 06:15:17 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin’s Record Futures Open Interest Raises Risk of Violent Liquidations",
+      "link": "https://www.investing.com/analysis/bitcoins-record-futures-open-interest-raises-risk-of-violent-liquidations-200693804",
+      "pubDate": "Dec 17, 2026 20:52 GMT"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定　",
+      "link": "https://coinpost.jp/?p=752687",
+      "pubDate": "Fri, 18 Dec 2026 05:50:19 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000"
+    }
+  ]
+}
