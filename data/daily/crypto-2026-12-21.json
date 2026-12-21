@@ -1,0 +1,168 @@
+{
+  "type": "crypto",
+  "date": "2026-12-21",
+  "seoTitle": "2026年12月21日の暗号資産市場分析",
+  "seoDescription": "主要コインの動向や注目プロジェクトの進捗を整理。市場全体の地合いや今後の確認ポイントを解説。",
+  "article": "# 1分で読める結論\nビットコインが700万円を割り込む一方で、SECとCFTCの新たな承認により規制環境が変化。特許出願や著名人の発言が市場に影響を与える中、個別プロジェクトの動きも注視される。\n\n## 今日の暗号資産市場の地合い\n市場全体は不安定な状況にあり、特にビットコインは約64兆円の含み損を抱えている。米国のSECとCFTCの新承認が規制への期待を生む一方、特定のプロジェクトに対する懸念も残る。全体的には弱気な地合いが続いている。\n\n## 今日の主要トピック3つ\n1. ビットコインが一時700万円を割り込み、さらなる価格変動が懸念される。\n2. SECとCFTCの新たな委員の承認がトークン化市場への影響を及ぼす可能性。\n3. 衛星でのビットコイン採掘に関する特許出願が公開され、採掘方法への新たなアプローチが注目される。\n\n## メインコインの整理\n- **ビットコイン**: 一時700万円を下回る。市場の含み損が64兆円を超え、価格の下落が続く。特に、マイクロンの決算やPCE発表が注視される。\n- **イーサリアム**: 耐量子署名への移行が最優先課題とされ、セキュリティの強化が求められている。\n- **その他の主要コイン**: 市場全体の地合いが悪化しており、特に影響を受けているプロジェクトは注意が必要。特定の価格や変動についての具体的なデータはなく、トレンドを見守る必要がある。\n\n## 個別プロジェクトの進捗\n- **衛星でのビットコイン採掘**: 米国の発明家が特許を出願し、新たな採掘技術の可能性が示唆されている。\n- **SEC・CFTCの新委員**: 超党派の承認が進み、今後の規制環境に影響を与える可能性がある。\n- **量子対策**: サトシのビットコイン鍵が18年間無傷であることが確認され、量子対策に対する警鐘が鳴らされている。\n\n## 今日の要約から見える示唆\n市場は引き続き不安定であり、特に規制環境や新技術の進展が価格に影響を与える要因となる。特許出願や著名人の発言など、ニュースの動向が市場に影響を及ぼす可能性が高い。\n\n## 次に確認すべきこと\n- ビットコインの価格動向を引き続き注視し、700万円のサポートラインが維持されるか確認する。\n- SECとCFTCの新委員による今後の規制方針をチェックする。\n- 衛星採掘特許に関連する技術の進展や影響を調査する。\n\n## 今日の結論\nビットコイン市場は依然として厳しい状況にあるが、規制の変化や新技術への期待が混在している。特に、SEC・CFTCの動向や新しい採掘アプローチに注目が集まる中、今後の市場展開を見守る必要がある。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
+      "link": "https://coinpost.jp/?p=752922",
+      "pubDate": "Mon, 21 Dec 2026 10:00:49 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "pubDate": "Mon, 21 Dec 2026 00:22:02 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "衛星でビットコインを採掘、米発明家の特許出願が公開",
+      "link": "https://coinpost.jp/?p=752926",
+      "pubDate": "Mon, 21 Dec 2026 09:12:04 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
+      "link": "https://coinpost.jp/?p=752916",
+      "pubDate": "Mon, 21 Dec 2026 08:40:14 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "超党派のSEC・CFTC委員4人承認　トークン化と予測市場に影響も",
+      "link": "https://coinpost.jp/?p=752912",
+      "pubDate": "Mon, 21 Dec 2026 07:51:28 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
+      "link": "https://coinpost.jp/?p=752909",
+      "pubDate": "Mon, 21 Dec 2026 07:22:15 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "pubDate": "Sun, 20 Dec 2026 22:21:27 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=752710",
+      "pubDate": "Sun, 20 Dec 2026 11:30:57 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
+      "link": "https://coinpost.jp/?p=752743",
+      "pubDate": "Sun, 20 Dec 2026 09:25:23 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
+      "link": "https://coinpost.jp/?p=752863",
+      "pubDate": "Sat, 19 Dec 2026 20:00:49 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因",
+      "link": "https://coinpost.jp/?p=752878",
+      "pubDate": "Sat, 19 Dec 2026 16:00:32 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
+      "link": "https://coinpost.jp/?p=752886",
+      "pubDate": "Sat, 19 Dec 2026 13:35:33 +0900"
+    }
+  ]
+}
