@@ -1,228 +1,525 @@
 [
   {
-    "source": "CoinPost",
+    "source": "あたらしい経済",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
-    "link": "https://coinpost.jp/?p=752922",
-    "pubDate": "Mon, 21 Dec 2026 10:00:49 +0900"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
-    "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-    "pubDate": "Mon, 21 Dec 2026 00:22:02 +0000"
+    "title": "同じインプットでも成果が変わる。伝播する触媒「WILL」（「そうだったのかブロックチェーン Ep.28」内田善彦・酒井勇也・大津賀新也）",
+    "link": "https://www.neweconomy.jp/features/sbc/636046",
+    "pubDate": "Tue, 22 Dec 2026 03:00:04 +0000"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "衛星でビットコインを採掘、米発明家の特許出願が公開",
-    "link": "https://coinpost.jp/?p=752926",
-    "pubDate": "Mon, 21 Dec 2026 09:12:04 +0900"
+    "title": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定",
+    "link": "https://coinpost.jp/?p=753033",
+    "pubDate": "Tue, 22 Dec 2026 11:30:21 +0900"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
-    "link": "https://coinpost.jp/?p=752916",
-    "pubDate": "Mon, 21 Dec 2026 08:40:14 +0900"
+    "title": "スタークネット、アドレスを変えずに量子対策が可能に",
+    "link": "https://coinpost.jp/?p=753032",
+    "pubDate": "Tue, 22 Dec 2026 11:15:17 +0900"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "超党派のSEC・CFTC委員4人承認　トークン化と予測市場に影響も",
-    "link": "https://coinpost.jp/?p=752912",
-    "pubDate": "Mon, 21 Dec 2026 07:51:28 +0900"
+    "title": "リミックスポイント、8000万円で10.74BTC追加購入",
+    "link": "https://coinpost.jp/?p=753085",
+    "pubDate": "Tue, 22 Dec 2026 10:54:52 +0900"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
-    "link": "https://coinpost.jp/?p=752909",
-    "pubDate": "Mon, 21 Dec 2026 07:22:15 +0900"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-    "pubDate": "Sun, 20 Dec 2026 22:21:27 +0000"
+    "title": "休眠6年超のイーサリアム10万ETH移動　約245億円相当",
+    "link": "https://coinpost.jp/?p=753056",
+    "pubDate": "Tue, 22 Dec 2026 10:00:55 +0900"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
-    "link": "https://coinpost.jp/?p=752710",
-    "pubDate": "Sun, 20 Dec 2026 11:30:57 +0900"
+    "title": "米下院、予測市場でテロや戦争などに関する賭けを禁止する法案可決",
+    "link": "https://coinpost.jp/?p=753051",
+    "pubDate": "Tue, 22 Dec 2026 09:40:15 +0900"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
-    "link": "https://coinpost.jp/?p=752743",
-    "pubDate": "Sun, 20 Dec 2026 09:25:23 +0900"
+    "title": "ビットゴー、保管ビットコイン8割超が量子対策済み",
+    "link": "https://coinpost.jp/?p=753034",
+    "pubDate": "Tue, 22 Dec 2026 09:15:23 +0900"
   },
   {
-    "source": "CoinDesk",
+    "source": "CoinPost",
     "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-    "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-    "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000"
+    "market": "jp",
+    "lang": "ja",
+    "title": "キャピタルB、3110万円超相当のビットコインを追加取得",
+    "link": "https://coinpost.jp/?p=753036",
+    "pubDate": "Tue, 22 Dec 2026 08:15:40 +0900"
   },
   {
-    "source": "CoinDesk",
+    "source": "CoinPost",
     "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-    "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000"
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
+    "link": "https://coinpost.jp/?p=753012",
+    "pubDate": "Tue, 22 Dec 2026 08:00:59 +0900"
   },
   {
-    "source": "CoinDesk",
+    "source": "CoinPost",
     "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-    "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000"
+    "market": "jp",
+    "lang": "ja",
+    "title": "未更新iPhoneは閲覧だけで感染、仮想通貨窃取の攻撃をカスペルスキーが確認",
+    "link": "https://coinpost.jp/?p=753024",
+    "pubDate": "Tue, 22 Dec 2026 07:45:20 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "大和証券グループ、暗号資産ETFに備え交換業登録を27年度に目指す",
+    "link": "https://coinpost.jp/?p=753010",
+    "pubDate": "Tue, 22 Dec 2026 07:35:55 +0900"
   },
   {
     "source": "Investing",
     "category": "stocks",
     "market": "global",
     "lang": "en",
-    "title": "7 Tanker Stocks to Watch in 2027",
-    "link": "https://www.investing.com/analysis/7-tanker-stocks-to-watch-in-2027-200693901",
-    "pubDate": "Dec 19, 2026 11:08 GMT"
+    "title": "S&P 500 E-Mini Rally Faces Profit-Taking Risks as Bulls Approach 7,500",
+    "link": "https://www.investing.com/analysis/sp-500-emini-rally-faces-profittaking-risks-as-bulls-approach-7500-200694037",
+    "pubDate": "Dec 21, 2026 21:33 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Snap Stock Gains 5.6% as Investors Reassess Its Profitability Turnaround",
+    "link": "https://www.investing.com/analysis/snap-stock-gains-56-as-investors-reassess-its-profitability-turnaround-200694034",
+    "pubDate": "Dec 21, 2026 21:15 GMT"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+    "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+    "pubDate": "Mon, 21 Dec 2026 20:52:58 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Anthropic Joined the Nasdaq 100 and Fell 12%: The Real Test Starts January 5",
+    "link": "https://www.investing.com/analysis/anthropic-joined-the-nasdaq-100-and-fell-12-the-real-test-starts-january-5-200694032",
+    "pubDate": "Dec 21, 2026 20:46 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "The Case for an Earnings-Driven Rally in the New Year",
+    "link": "https://www.investing.com/analysis/the-case-for-an-earningsdriven-rally-in-the-new-year-200694031",
+    "pubDate": "Dec 21, 2026 20:40 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Inflation, AI, and Fed Outlook Shape a Shortened Trading Week",
+    "link": "https://www.investing.com/analysis/inflation-ai-and-fed-outlook-shape-a-shortened-trading-week-200693985",
+    "pubDate": "Dec 21, 2026 20:35 GMT"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+    "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+    "pubDate": "Mon, 21 Dec 2026 20:34:32 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices",
+    "link": "https://www.investing.com/analysis/nvidia-broadcom-and-tsmc-finding-growth-stocks-at-value-prices-200694030",
+    "pubDate": "Dec 21, 2026 20:26 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Beyond Moderna and Merck: Stocks Poised to Benefit From Cancer Vaccines",
+    "link": "https://www.investing.com/analysis/beyond-moderna-and-merck-stocks-poised-to-benefit-from-cancer-vaccines-200694029",
+    "pubDate": "Dec 21, 2026 19:49 GMT"
   },
   {
     "source": "Investing",
     "category": "macro",
     "market": "global",
     "lang": "en",
-    "title": "America’s Affordability Crisis Has 1 Problem No One Really Wants to Fix",
-    "link": "https://www.investing.com/analysis/affordability-crisis-the-1-thing-no-one-really-wants-to-fix-200693850",
-    "pubDate": "Dec 19, 2026 11:06 GMT"
+    "title": "US Dollar’s Breakout Was Invalidated: Gold Miners Noticed First",
+    "link": "https://www.investing.com/analysis/us-dollars-breakout-was-invalidated-gold-miners-noticed-first-200694026",
+    "pubDate": "Dec 21, 2026 19:39 GMT"
   },
   {
     "source": "Investing",
     "category": "stocks",
     "market": "global",
     "lang": "en",
-    "title": "The AI Trade in 2027 Will Be About Bottlenecks, Not Bigger Data Centers",
-    "link": "https://www.investing.com/analysis/the-ai-trade-in-2027-will-be-about-bottlenecks-not-bigger-data-centers-200693900",
-    "pubDate": "Dec 19, 2026 11:06 GMT"
+    "title": "Cruise Bookings Are Strong, but Which of These Stocks Has the Most Upside?",
+    "link": "https://www.investing.com/analysis/cruise-bookings-are-strong-but-which-of-these-stocks-has-the-most-upside-200694028",
+    "pubDate": "Dec 21, 2026 19:30 GMT"
   },
   {
     "source": "Investing",
     "category": "stocks",
     "market": "global",
     "lang": "en",
-    "title": "Wall Street’s S&P 500 Bets Are Sending Conflicting Signals",
-    "link": "https://www.investing.com/analysis/wall-streets-sp-500-bets-are-sending-conflicting-signals-200693916",
-    "pubDate": "Dec 19, 2026 11:05 GMT"
+    "title": "Ondas Holdings Gains Momentum as Its Defense Drone Business Takes Flight",
+    "link": "https://www.investing.com/analysis/ondas-holdings-gains-momentum-as-its-defense-drone-business-takes-flight-200694027",
+    "pubDate": "Dec 21, 2026 19:03 GMT"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
-    "link": "https://coinpost.jp/?p=752863",
-    "pubDate": "Sat, 19 Dec 2026 20:00:49 +0900"
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "Stocks Swing From Fear to Greed Ahead of the Holidays",
+    "link": "https://www.investing.com/analysis/stocks-swing-from-fear-to-greed-ahead-of-the-holidays-200694024",
+    "pubDate": "Dec 21, 2026 18:10 GMT"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因",
-    "link": "https://coinpost.jp/?p=752878",
-    "pubDate": "Sat, 19 Dec 2026 16:00:32 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
-    "link": "https://coinpost.jp/?p=752886",
-    "pubDate": "Sat, 19 Dec 2026 13:35:33 +0900"
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "November PCE, Q3 GDP and Breakeven Inflation Rates in Focus",
+    "link": "https://www.investing.com/analysis/november-pce-q3-gdp-and-breakeven-inflation-rates-in-focus-200693949",
+    "pubDate": "Dec 21, 2026 16:50 GMT"
   },
   {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
     "lang": "en",
-    "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-    "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-    "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000"
+    "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+    "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+    "pubDate": "Mon, 21 Dec 2026 16:45:59 +0000"
   },
   {
     "source": "Investing",
     "category": "macro",
     "market": "global",
     "lang": "en",
-    "title": "Why Traders Break Their Own Rules and 6 Ways to Fix It",
-    "link": "https://www.investing.com/analysis/why-traders-break-their-own-rules-and-6-ways-to-fix-it-200693899",
-    "pubDate": "Dec 18, 2026 21:42 GMT"
+    "title": "Binance’s $18.81 Median Stock Trade Says More About BNB Than Any Price Chart",
+    "link": "https://www.investing.com/analysis/binances-1881-median-stock-trade-says-more-about-bnb-than-any-price-chart-200694013",
+    "pubDate": "Dec 21, 2026 16:15 GMT"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+    "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "pubDate": "Mon, 21 Dec 2026 13:59:30 +0000"
   },
   {
     "source": "Investing",
-    "category": "stocks",
+    "category": "fx",
     "market": "global",
     "lang": "en",
-    "title": "Micron’s Dip Is a Screaming Buy",
-    "link": "https://www.investing.com/analysis/microns-dip-is-a-screaming-buy-200693898",
-    "pubDate": "Dec 18, 2026 21:20 GMT"
+    "title": "NZD/JPY Faces Renewed Downside Risk as Bears Test the Rising Support Line",
+    "link": "https://www.investing.com/analysis/nzdjpy-faces-renewed-downside-risk-as-bears-test-the-rising-support-line-200694004",
+    "pubDate": "Dec 21, 2026 13:48 GMT"
   },
   {
-    "source": "Investing",
-    "category": "stocks",
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "【12/21話題】ハイパーリキッドが耐量子署名方式をテストネットに導入、米SECが株式の注文保護規則を撤廃へなど（音声ニュース）",
+    "link": "https://www.neweconomy.jp/posts/636062",
+    "pubDate": "Mon, 21 Dec 2026 13:21:49 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
     "market": "global",
     "lang": "en",
-    "title": "A Tale of 2 Retailers: Nike Disappoints and Darden Surprises",
-    "link": "https://www.investing.com/analysis/a-tale-of-2-retailers-nike-disappoints-and-darden-surprises-200693897",
-    "pubDate": "Dec 18, 2026 21:15 GMT"
+    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+    "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "pubDate": "Mon, 21 Dec 2026 12:49:28 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+    "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+    "pubDate": "Mon, 21 Dec 2026 12:02:08 +0000"
   },
   {
     "source": "Investing",
     "category": "macro",
     "market": "global",
     "lang": "en",
-    "title": "The $7.6 Trillion Options Expiry Could Fuel Wall Street’s Santa Rally",
-    "link": "https://www.investing.com/analysis/the-76-trillion-options-expiry-could-fuel-wall-streets-santa-rally-200693896",
-    "pubDate": "Dec 18, 2026 21:10 GMT"
+    "title": "US Dollar Holds Firm as Hawkish Fed Bets Keep Yen and Gold Under Pressure",
+    "link": "https://www.investing.com/analysis/dollar-holds-firm-as-hawkish-fed-bets-keep-yen-and-gold-under-pressure-200693995",
+    "pubDate": "Dec 21, 2026 11:16 GMT"
   },
   {
     "source": "Investing",
     "category": "macro",
     "market": "global",
     "lang": "en",
-    "title": "US Dollar Bulls Defend a Breakout: Can Gold Hold Support?",
-    "link": "https://www.investing.com/analysis/us-dollar-bulls-defend-a-breakout-can-gold-hold-support-200693895",
-    "pubDate": "Dec 18, 2026 20:49 GMT"
+    "title": "Gold Tests Trendline Support Near $3,640",
+    "link": "https://www.investing.com/analysis/gold-tests-trendline-support-near-3640-200693994",
+    "pubDate": "Dec 21, 2026 10:53 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "FX Daily: Santa Has Arrived on Wall Street, but King Dollar Is Here to Stay",
+    "link": "https://www.investing.com/analysis/fx-daily-santa-has-arrived-on-wall-street-but-king-dollar-is-here-to-stay-200693993",
+    "pubDate": "Dec 21, 2026 10:43 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "GBP/USD at a Crossroads: Can Sterling Recover Before Year-End?",
+    "link": "https://www.investing.com/analysis/gbpusd-at-a-crossroads-can-sterling-recover-before-yearend-200693990",
+    "pubDate": "Dec 21, 2026 10:21 GMT"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "pubDate": "Mon, 21 Dec 2026 10:02:30 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "Inflation Swaps at 1.65% Versus Hawkish Monetary Policy",
+    "link": "https://www.investing.com/analysis/inflation-swaps-at-165-versus-hawkish-monetary-policy-200693986",
+    "pubDate": "Dec 21, 2026 09:54 GMT"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "pubDate": "Mon, 21 Dec 2026 09:18:10 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "メルカリでジパングコイン（ZPG）取扱開始、コインチェック連携で計14銘柄に",
+    "link": "https://www.neweconomy.jp/posts/636077",
+    "pubDate": "Mon, 21 Dec 2026 09:10:38 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "カントンネットワーク、耐量子署名方式「ML-DSA-65」をメインネットに導入",
+    "link": "https://www.neweconomy.jp/posts/636065",
+    "pubDate": "Mon, 21 Dec 2026 08:55:05 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+    "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+    "pubDate": "Mon, 21 Dec 2026 08:45:08 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "Australia Was a Housing Bubble Sitting on an Iron Ore Mine - Now Both Are Cracking",
+    "link": "https://www.investing.com/analysis/australia-was-a-housing-bubble-sitting-on-an-iron-ore-mine--now-both-are-cracking-200693981",
+    "pubDate": "Dec 21, 2026 08:37 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "USD/JPY Tests 1.236 Resistance Arc, Awaits Directional Confirmation",
+    "link": "https://www.investing.com/analysis/usdjpy-tests-1236-resistance-arc-awaits-directional-confirmation-200693979",
+    "pubDate": "Dec 21, 2026 08:11 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "US Dollar Rises for 8 Straight Weeks: How Durable Is the Demand?",
+    "link": "https://www.investing.com/analysis/us-dollar-rises-for-8-straight-weeks-how-durable-is-the-demand-200693977",
+    "pubDate": "Dec 21, 2026 07:52 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "China Holds Rates for 19 Months: Is Monetary Caution Hurting Growth?",
+    "link": "https://www.investing.com/analysis/china-holds-rates-for-19-months-is-monetary-caution-hurting-growth-200693976",
+    "pubDate": "Dec 21, 2026 07:51 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "Silver Price Forecast: Is XAG/USD Setting Up for a Potential Recovery?",
+    "link": "https://www.investing.com/analysis/silver-price-forecast-is-xagusd-setting-up-for-a-potential-recovery-200693974",
+    "pubDate": "Dec 21, 2026 07:50 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "India’s Rupee Holds Steady as Oil Rises: Can Foreign Inflows Protect It?",
+    "link": "https://www.investing.com/analysis/indias-rupee-holds-steady-as-oil-rises-can-foreign-inflows-protect-it-200693972",
+    "pubDate": "Dec 21, 2026 07:49 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "Silver in 2027: Is a Recovery on the Horizon or Another Downturn Ahead?",
+    "link": "https://www.investing.com/analysis/silver-in-2027-is-a-recovery-on-the-horizon-or-another-downturn-ahead-200693971",
+    "pubDate": "Dec 21, 2026 07:49 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "First Light News: Asia Catches a Bid and Shrugs Off Possible Chip Curb",
+    "link": "https://www.investing.com/analysis/first-light-news-asia-catches-a-bid-and-shrugs-off-possible-chip-curb-200693970",
+    "pubDate": "Dec 21, 2026 07:16 GMT"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットバンク、クーコインとの暗号資産入出金を制限。EU制裁受け",
+    "link": "https://www.neweconomy.jp/posts/636039",
+    "pubDate": "Mon, 21 Dec 2026 07:10:11 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "グーグル、高速・低コストのAI「Gemini Helium」提供開始。無料ユーザーも対象に",
+    "link": "https://www.neweconomy.jp/posts/636031",
+    "pubDate": "Mon, 21 Dec 2026 07:03:57 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "オープンAI、音声AI「GPT-Live-1.2」提供開始。聞く・話す・見るを同時に",
+    "link": "https://www.neweconomy.jp/posts/636027",
+    "pubDate": "Mon, 21 Dec 2026 06:59:20 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットゲット、ドバイで暗号資産事業者の正式認可取得。現物・証拠金取引の提供へ",
+    "link": "https://www.neweconomy.jp/posts/636018",
+    "pubDate": "Mon, 21 Dec 2026 06:54:49 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "UBS、ステーブルコイン準備金向けファンドを立ち上げ。2027年初めにトークン化受益権も",
+    "link": "https://www.neweconomy.jp/posts/636014",
+    "pubDate": "Mon, 21 Dec 2026 06:48:36 +0000"
+  },
+  {
+    "source": "あたらしい経済",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "バイナンス、EU制裁対応でクーコイン関連の取引停止",
+    "link": "https://www.neweconomy.jp/posts/636013",
+    "pubDate": "Mon, 21 Dec 2026 06:44:31 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+    "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+    "pubDate": "Mon, 21 Dec 2026 05:56:45 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "Approaching a Very Critical Time for the US Dollar",
+    "link": "https://www.investing.com/analysis/approaching-a-very-critical-time-for-the-us-dollar-200693956",
+    "pubDate": "Dec 21, 2026 05:30 GMT"
   },
   {
     "source": "Investing",
@@ -235,69 +532,6 @@
   },
   {
     "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "Nike’s 29% China Sales Slump Deepens Concerns Over Its Turnaround",
-    "link": "https://www.investing.com/analysis/nikes-29-china-sales-slump-deepens-concerns-over-its-turnaround-200693893",
-    "pubDate": "Dec 18, 2026 19:32 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "Broadcom’s $125 Billion AI Revenue Outlook Reshapes Its Valuation Case",
-    "link": "https://www.investing.com/analysis/broadcoms-125-billion-ai-revenue-outlook-reshapes-its-valuation-case-200693892",
-    "pubDate": "Dec 18, 2026 19:11 GMT"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-    "pubDate": "Fri, 18 Dec 2026 19:09:13 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-    "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000"
-  },
-  {
-    "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "The AI Bull Market Is Bending - Will It Break?",
-    "link": "https://www.investing.com/analysis/the-ai-bull-market-is-bending--will-it-break-200693867",
-    "pubDate": "Dec 18, 2026 18:56 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "Kraft Heinz’s Nearly 7% Dividend Looks Attractive, but Is the Stock Worth Buying?",
-    "link": "https://www.investing.com/analysis/kraft-heinzs-nearly-7-dividend-looks-attractive-but-is-the-stock-worth-buying-200693856",
-    "pubDate": "Dec 18, 2026 18:55 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "Is Palantir’s Slowing Contract Growth a Warning Sign or a Misleading Metric?",
-    "link": "https://www.investing.com/analysis/is-palantirs-slowing-contract-growth-a-warning-sign-or-a-misleading-metric-200693891",
-    "pubDate": "Dec 18, 2026 18:54 GMT"
-  },
-  {
-    "source": "Investing",
     "category": "fx",
     "market": "global",
     "lang": "en",
@@ -307,246 +541,12 @@
   },
   {
     "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "Restoring Confidence in US Treasuries May Come at Gold’s Expense",
-    "link": "https://www.investing.com/analysis/why-restoring-confidence-in-us-treasuries-comes-at-golds-expense-200693881",
-    "pubDate": "Dec 18, 2026 16:33 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "US Dollar Is Losing Momentum Despite Fed Rate Hike Expectations",
-    "link": "https://www.investing.com/analysis/us-dollar-is-losing-momentum-despite-fed-rate-hike-expectations-200693878",
-    "pubDate": "Dec 18, 2026 16:16 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "Even the Banks Themselves Are Expecting a Difficult 2027",
-    "link": "https://www.investing.com/analysis/even-the-banks-themselves-are-expecting-a-difficult-2027-200693880",
-    "pubDate": "Dec 18, 2026 16:06 GMT"
-  },
-  {
-    "source": "Investing",
     "category": "crypto",
     "market": "global",
     "lang": "en",
     "title": "Bitcoin Struggles to Break Its Downtrend as Crypto Selling Pressure Builds",
     "link": "https://www.investing.com/analysis/bitcoin-struggles-to-break-its-downtrend-as-crypto-selling-pressure-builds-200693872",
     "pubDate": "Dec 18, 2026 14:25 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "USD/JPY Bulls Regain Momentum as BOJ Tightening Falls Short",
-    "link": "https://www.investing.com/analysis/usdjpy-bulls-regain-momentum-as-boj-tightening-falls-short-200693871",
-    "pubDate": "Dec 18, 2026 14:07 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "Santa Is Coming to Wall Street, but the Fed May Bring Coal",
-    "link": "https://www.investing.com/analysis/santa-is-coming-to-wall-street-but-the-fed-may-bring-coal-200693873",
-    "pubDate": "Dec 18, 2026 13:57 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "What Economists Got Right and Wrong About the Global Economy in 2026",
-    "link": "https://www.investing.com/analysis/what-economists-got-right-and-wrong-about-the-global-economy-in-2026-200693870",
-    "pubDate": "Dec 18, 2026 13:36 GMT"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "【12/18話題】ペイワードが未公開株のトークン化「xPO」提供へ、Baseが耐量子WG発足、EFが楕円曲線暗号への新攻撃手法を発見など（音声ニュース）",
-    "link": "https://www.neweconomy.jp/posts/635761",
-    "pubDate": "Fri, 18 Dec 2026 13:14:23 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Bitcoin’s year in summary: More pain, less gain",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-    "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "BOJ Hikes and USD/JPY Yawns",
-    "link": "https://www.investing.com/analysis/boj-hikes-and-usdjpy-yawns-200693865",
-    "pubDate": "Dec 18, 2026 11:52 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "USD/JPY Movements Are Being Driven by Future Monetary Policy Expectations",
-    "link": "https://www.investing.com/analysis/usdjpy-movements-are-being-driven-by-future-monetary-policy-expectations-200693864",
-    "pubDate": "Dec 18, 2026 11:39 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "How US Dollar Strength Impacts Emerging Markets and Global Investments",
-    "link": "https://www.investing.com/analysis/how-us-dollar-strength-impacts-emerging-markets-and-global-investments-200693863",
-    "pubDate": "Dec 18, 2026 11:33 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "Stocks Slip as Rally Falters, Yen Firms After BoJ Hikes Again",
-    "link": "https://www.investing.com/analysis/stocks-slip-as-rally-falters-yen-firms-after-boj-hikes-again-200693860",
-    "pubDate": "Dec 18, 2026 11:08 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "US Dollar’s Weekly RSI Topped 77 - Here’s What Followed",
-    "link": "https://www.investing.com/analysis/us-dollars-weekly-rsi-topped-77--heres-what-followed-200693858",
-    "pubDate": "Dec 18, 2026 11:03 GMT"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-    "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-    "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "FX Daily: BoJ Day 7 Hikes, a Halved Rate Gap and a Weaker Yen",
-    "link": "https://www.investing.com/analysis/fx-daily-boj-day-seven-hikes-a-halved-rate-gap-and-a-weaker-yen-200693848",
-    "pubDate": "Dec 18, 2026 08:46 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "The US Dollar’s Strength Is About More Than the Federal Reserve",
-    "link": "https://www.investing.com/analysis/the-us-dollars-strength-is-about-more-than-the-federal-reserve-200693845",
-    "pubDate": "Dec 18, 2026 08:39 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "fx",
-    "market": "global",
-    "lang": "en",
-    "title": "USD/JPY: Hawkish BoJ Hike Gives Yen a Chance",
-    "link": "https://www.investing.com/analysis/usdjpy-hawkish-boj-hike-gives-yen-a-chance-200693842",
-    "pubDate": "Dec 18, 2026 08:22 GMT"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "Base、耐量子ワーキンググループ発足。33の企業・プロジェクトが参加",
-    "link": "https://www.neweconomy.jp/posts/635749",
-    "pubDate": "Fri, 18 Dec 2026 07:19:24 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ファイアブロックス、AIによるAPIキー攻撃の加速に警鐘。異常検知機能を標準搭載",
-    "link": "https://www.neweconomy.jp/posts/635742",
-    "pubDate": "Fri, 18 Dec 2026 07:06:58 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ソラナ、耐量子対応を2027年2月に前倒し。資産保護とコンセンサスの安全性確保へ",
-    "link": "https://www.neweconomy.jp/posts/635728",
-    "pubDate": "Fri, 18 Dec 2026 06:09:29 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "イーサリアム財団の研究チーム、楕円曲線暗号への新たな攻撃手法を発見",
-    "link": "https://www.neweconomy.jp/posts/635715",
-    "pubDate": "Fri, 18 Dec 2026 06:02:05 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ビットコイン向け耐量子署名方式「SHRINCS」にBIP363割り当て",
-    "link": "https://www.neweconomy.jp/posts/635695",
-    "pubDate": "Fri, 18 Dec 2026 04:21:49 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "イーサL2のスクロール、AI特化パーミッション型ネットワークへの移行を再提案",
-    "link": "https://www.neweconomy.jp/posts/635688",
-    "pubDate": "Fri, 18 Dec 2026 04:07:07 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "マネーグラムとクロスミント、ステラ上で耐量子署名を用いた取引に成功",
-    "link": "https://www.neweconomy.jp/posts/635669",
-    "pubDate": "Fri, 18 Dec 2026 03:58:01 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "日本郵便とスシトップ、NFT活用のデジタルスタンプラリーを全国展開",
-    "link": "https://www.neweconomy.jp/posts/635643",
-    "pubDate": "Fri, 18 Dec 2026 03:53:03 +0000"
-  },
-  {
-    "source": "あたらしい経済",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "バイナンス、ウクライナでライセンス取得と現地取引所の設立を計画",
-    "link": "https://www.neweconomy.jp/posts/635634",
-    "pubDate": "Fri, 18 Dec 2026 03:50:28 +0000"
   },
   {
     "source": "Investing",

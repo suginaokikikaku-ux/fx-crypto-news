@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-22",
+  "seoTitle": "暗号資産市場動向とプロジェクト進捗",
+  "seoDescription": "今日の暗号資産市場の地合いと主要コインの進捗、注目プロジェクトの最新情報をお届けします。",
+  "article": "## 1分で読める結論\n今日の暗号資産市場は量子対策関連のニュースが注目されており、ビットコインやイーサリアムの動きが見られます。特に、量子攻撃に対する耐性が強化される中で、保管ビットコインの安全性が高まっています。\n\n## 今日の暗号資産市場の地合い\n市場全体は量子コンピュータによる脅威に対する対応が進んでおり、セキュリティ強化に向けた動きが活発です。特にビットコインとイーサリアムは、量子対策の進展が市場の信頼性を高めています。\n\n## 今日の主要トピック3つ\n1. **コインベースが保管ビットコインの9割以上を量子攻撃に耐性を持たせる**: これはユーザーの信頼性を向上させ、取引活動を促進する可能性がある。\n2. **イーサリアムの休眠資産が動く**: 10万ETHが移動し、245億円相当の資金が動いたことは、市場に新たな流動性をもたらす可能性がある。\n3. **量子対策の新提案『ハッシュストーン』**: 既存のセキュリティを退役させることなく新しい保護策を導入しようとしている。\n\n## メインコインの整理\n- **ビットコイン**: 量子攻撃への対策が進展し、セキュリティの向上が期待される。複数の企業が保管しているビットコインの大部分が量子対策済み。\n- **イーサリアム**: 休眠していた資産が動いたことで、市場の流動性が増加。今後の動向に注目が集まる。\n\n## 個別プロジェクトの進捗\n- **リミックスポイント**: 8000万円で10.74BTCを追加購入。これは資産拡充の一環であり、今後の動きに影響を与える可能性がある。\n- **大和証券グループ**: 27年度に暗号資産ETFに備えた交換業登録を目指す動きが見られ、今後の規制環境に影響を及ぼす可能性がある。\n\n## 今日の要約から見える示唆\n量子対策に関する進展は、特にビットコインとイーサリアムにとって重要なテーマとなっている。これに伴い、投資家の信頼感が高まり、資金の流入が見込まれる。流動性の向上が市場全体にプラスの影響を与える可能性がある。\n\n## 次に確認すべきこと\n- 量子対策に関するさらなる技術的進展や新たな提案の詳細を追跡する。\n- イーサリアムの資金移動が市場に与える影響を観察する。\n- 大和証券グループの動きが今後の規制にどのように影響するかを見守る。\n\n## 今日の結論\n今日の市場は量子対策関連のニュースによって活発化しており、ビットコインやイーサリアムの動向が特に注目される。今後の進展により、さらなる市場の変動が期待される。",
+  "meta": {
+    "sources": [
+      "あたらしい経済",
+      "CoinPost",
+      "CoinDesk"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "同じインプットでも成果が変わる。伝播する触媒「WILL」（「そうだったのかブロックチェーン Ep.28」内田善彦・酒井勇也・大津賀新也）",
+      "link": "https://www.neweconomy.jp/features/sbc/636046",
+      "pubDate": "Tue, 22 Dec 2026 03:00:04 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定",
+      "link": "https://coinpost.jp/?p=753033",
+      "pubDate": "Tue, 22 Dec 2026 11:30:21 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "スタークネット、アドレスを変えずに量子対策が可能に",
+      "link": "https://coinpost.jp/?p=753032",
+      "pubDate": "Tue, 22 Dec 2026 11:15:17 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "リミックスポイント、8000万円で10.74BTC追加購入",
+      "link": "https://coinpost.jp/?p=753085",
+      "pubDate": "Tue, 22 Dec 2026 10:54:52 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "休眠6年超のイーサリアム10万ETH移動　約245億円相当",
+      "link": "https://coinpost.jp/?p=753056",
+      "pubDate": "Tue, 22 Dec 2026 10:00:55 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米下院、予測市場でテロや戦争などに関する賭けを禁止する法案可決",
+      "link": "https://coinpost.jp/?p=753051",
+      "pubDate": "Tue, 22 Dec 2026 09:40:15 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットゴー、保管ビットコイン8割超が量子対策済み",
+      "link": "https://coinpost.jp/?p=753034",
+      "pubDate": "Tue, 22 Dec 2026 09:15:23 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "キャピタルB、3110万円超相当のビットコインを追加取得",
+      "link": "https://coinpost.jp/?p=753036",
+      "pubDate": "Tue, 22 Dec 2026 08:15:40 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
+      "link": "https://coinpost.jp/?p=753012",
+      "pubDate": "Tue, 22 Dec 2026 08:00:59 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "未更新iPhoneは閲覧だけで感染、仮想通貨窃取の攻撃をカスペルスキーが確認",
+      "link": "https://coinpost.jp/?p=753024",
+      "pubDate": "Tue, 22 Dec 2026 07:45:20 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "大和証券グループ、暗号資産ETFに備え交換業登録を27年度に目指す",
+      "link": "https://coinpost.jp/?p=753010",
+      "pubDate": "Tue, 22 Dec 2026 07:35:55 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "pubDate": "Mon, 21 Dec 2026 20:52:58 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "pubDate": "Mon, 21 Dec 2026 20:34:32 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "pubDate": "Mon, 21 Dec 2026 16:45:59 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "pubDate": "Mon, 21 Dec 2026 13:59:30 +0000"
+    }
+  ]
+}
