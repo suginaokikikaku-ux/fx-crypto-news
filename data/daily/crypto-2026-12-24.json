@@ -1,0 +1,170 @@
+{
+  "type": "crypto",
+  "date": "2026-12-24",
+  "seoTitle": "最新暗号資産市場分析 - 2026年12月24日",
+  "seoDescription": "12月24日の暗号資産市場の地合いや主要トピックを分析し、今後の注目ポイントを整理します。",
+  "article": "# 1分で読める結論\n市場は量子リスクへの対応が注目される中、イーサリアム財団の新たなAIモデル評価指標やリミックスポイントのBTC購入が話題に。国内のトークン化進展も期待される。\n\n## 今日の暗号資産市場の地合い\n市場全体は量子コンピュータの影響を受ける懸念が広がり、特にビットコインやXRPなどの主要コインで影響が見られる。投資家はリスク管理を強化しており、価格動向には慎重な姿勢が伺える。特に米国のインフレデータが影響を及ぼし、引き続き価格に圧力がかかる可能性がある。\n\n## 今日の主要トピック3つ\n1. **イーサリアム財団が新AI評価指標「EthBench」をリリース** - このツールはAIモデルの性能を評価するためのもので、イーサリアムエコシステムの拡張に寄与することが期待されている。\n2. **リミックスポイントが5.22BTCを追加購入** - これは同社の5億円枠の86%を消化したもので、暗号資産の取得を進める姿勢を示している。\n3. **量子リスクに関する懸念** - コインベースのCEOが「差し迫った脅威はない」との見解を示したが、ビットコインやXRPなどの主要コインに対する量子対策が重要なテーマとして浮上している。\n\n## メインコインの整理\n- **ビットコイン**: 価格は47,000ドル付近で推移。量子コンピュータのリスクに対する対策が話題となっている。\n- **イーサリアム**: 新しいAI評価指標「EthBench」がリリースされ、今後の開発に期待が寄せられている。\n- **XRP**: 価格が1か月で19%下落。市場での売り圧力が強く、今後の展開が注視される。\n\n## 個別プロジェクトの進捗\n- **BOOSTRY**: 国内の国債・株トークン化は2029年以降に本格化すると予想され、金融市場への影響が期待される。\n- **プロジェクト・イレブン**: 80銘柄のERC-20トークンが量子リスクにさらされるとの分析を発表、今後の対応策が求められる。\n\n## 今日の要約から見える示唆\n量子リスクに対する懸念が高まっている中、イーサリアムの新しい技術開発や企業のBTC購入が市場の活性化に寄与する見込みがある。特に、量子コンピュータの影響を受ける銘柄の動向には注意が必要である。\n\n## 次に確認すべきこと\n- 各プロジェクトの量子対策の進捗状況\n- 米国のインフレデータの影響を受けた市場の反応\n- 新たに発表される技術やツールの市場への影響\n\n## 今日の結論\n市場全体は量子リスクへの対応が鍵となる中、特にイーサリアムの新たな技術開発が注目される。リミックスポイントの動きも含め、今後の進展に注目したい。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "Investing",
+      "CoinDesk",
+      "あたらしい経済"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "野村傘下BOOSTRY、国内の国債・株トークン化は2029年以降本格化と想定",
+      "link": "https://coinpost.jp/?p=753471",
+      "pubDate": "Thu, 24 Dec 2026 11:20:22 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "イーサリアム財団、AIモデル評価指標「EthBench」リリース",
+      "link": "https://coinpost.jp/?p=753460",
+      "pubDate": "Thu, 24 Dec 2026 11:00:59 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "リミックスポイント、5.22BTCを追加購入　5億円枠の86％を消化",
+      "link": "https://coinpost.jp/?p=753472",
+      "pubDate": "Thu, 24 Dec 2026 10:30:24 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "コインベースCEO、量子・暗号不安「差し迫った脅威はない」　対策は急ぐ",
+      "link": "https://coinpost.jp/?p=753459",
+      "pubDate": "Thu, 24 Dec 2026 10:00:36 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
+      "link": "https://coinpost.jp/?p=753439",
+      "pubDate": "Thu, 24 Dec 2026 09:20:49 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
+      "link": "https://coinpost.jp/?p=753442",
+      "pubDate": "Thu, 24 Dec 2026 08:45:38 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
+      "link": "https://coinpost.jp/?p=753423",
+      "pubDate": "Thu, 24 Dec 2026 07:50:34 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "暗号資産の損益計算方法の届出、確定申告書類で可能に＝国税庁",
+      "link": "https://coinpost.jp/?p=753424",
+      "pubDate": "Thu, 24 Dec 2026 06:55:36 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "アンソロピックのビットコイン量子研究、多くは開発者が着手済み＝ブロックストリーム幹部",
+      "link": "https://coinpost.jp/?p=753425",
+      "pubDate": "Thu, 24 Dec 2026 06:40:38 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "XRPレジャー、耐量子署名の導入可否を2027年3月末までに投票へ",
+      "link": "https://coinpost.jp/?p=753426",
+      "pubDate": "Thu, 24 Dec 2026 06:25:40 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Hot US Inflation Data Could Keep Bitcoin Under Pressure",
+      "link": "https://www.investing.com/analysis/hot-us-inflation-data-could-keep-bitcoin-under-pressure-200694172",
+      "pubDate": "Dec 23, 2026 15:40 GMT"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "pubDate": "Wed, 23 Dec 2026 12:09:01 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
+      "link": "https://www.neweconomy.jp/posts/636655",
+      "pubDate": "Wed, 23 Dec 2026 11:14:23 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "pubDate": "Wed, 23 Dec 2026 11:05:30 +0000"
+    }
+  ]
+}
