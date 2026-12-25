@@ -1,0 +1,170 @@
+{
+  "type": "crypto",
+  "date": "2026-12-25",
+  "seoTitle": "暗号資産市場の最新動向と注目プロジェクト",
+  "seoDescription": "今日の暗号資産市場の地合いや主要コインの状況、進捗しているプロジェクトを詳しく解説。次に確認すべきポイントも紹介。",
+  "article": "## 1分で読める結論\n本日は、バターネットワークが攻撃を受け5億円超が流出したことが市場に影響を与えています。また、ビットコインは現物買いが支持され5万ドルに迫る動きを見せており、他の主要コインにも注目です。特にステーブルコインに関する規制が進む中、今後の動向が注視されます。\n\n## 今日の暗号資産市場の地合い\n市場全体では、バターネットワークの攻撃による流出が影響を及ぼし、全体的に不安定な地合いが続いています。しかし、ビットコインは現物買いの流入が強く、重要な価格帯での抵抗を試す局面にあります。これに対し、他の主要コインも注目が集まっています。\n\n## 今日の主要トピック3つ\n1. **バターネットワークの攻撃**: 仮想通貨スワッププラットフォーム「バターネットワーク」が攻撃を受け、推計5億円超が流出しました。これにより、流動性や信頼性に対する懸念が高まっています。\n   - [詳細はこちら](https://coinpost.jp/?p=753678)\n\n2. **米財務省のステーブルコイン規制**: 2027年1月18日施行の「ジーニアス法」に基づくステーブルコインの州規制の最終規則が決定されました。これにより、各州での規制が明確化され、今後の市場にも影響が予想されます。\n   - [詳細はこちら](https://coinpost.jp/?p=753658)\n\n3. **ビットコインの価格動向**: 現物買い主導でビットコインが5万ドルに迫る動きを見せています。メジャーSQの需給にも注目が集まっており、投資家の動きが活発です。\n   - [詳細はこちら](https://coinpost.jp/?p=753671)\n\n## メインコインの整理\n- **ビットコイン (BTC)**: 現物買いが強く、重要な価格帯に近づいています。市場の抵抗を試す局面であり、今後の動きが注視されます。\n- **イーサリアム (ETH)**: 現在の回復は28%を記録していますが、機関投資家の需要が弱いことから、上昇には限界が見込まれます。\n- **XRP、ソラナ**: 現物ETFへの流入が続いており、これらの銘柄の需要も増加しています。\n\n## 個別プロジェクトの進捗\n- **バターネットワーク**: 攻撃を受けたことで、セキュリティ対策の強化が急務となっています。\n- **WalletConnect**: 不正アクセスが発生し、決済利用者の個人情報が流出する可能性があるため、ユーザーへの注意喚起が必要です。\n   - [詳細はこちら](https://coinpost.jp/?p=753641)\n\n## 今日の要約から見える示唆\nバターネットワークの攻撃は市場全体に不安をもたらしていますが、ビットコインはその中で強気の動きを維持しています。ステーブルコインの規制強化は市場の透明性を高める可能性がありますが、短期的には不安定な展開が続くでしょう。\n\n## 次に確認すべきこと\n- バターネットワークのセキュリティ強化の進捗状況\n- ステーブルコイン規制の詳細と市場への影響\n- ビットコインの価格動向と需給の変化\n\n## 今日の結論\n本日は、バターネットワークの攻撃や米財務省の規制決定が市場に影響を与えています。ビットコインは現物買いに支えられた動きを見せていますが、全体の地合いは依然として不安定です。今後の動向を注視しつつ、特定のプロジェクトの進捗を確認することが重要です。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "Investing",
+      "CoinDesk",
+      "あたらしい経済"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
+      "link": "https://coinpost.jp/?p=753678",
+      "pubDate": "Fri, 25 Dec 2026 10:00:08 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米財務省、2027年1月18日施行の「ジーニアス法」でステーブルコイン州規制の最終規則を決定",
+      "link": "https://coinpost.jp/?p=753658",
+      "pubDate": "Fri, 25 Dec 2026 09:35:57 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=753671",
+      "pubDate": "Fri, 25 Dec 2026 09:00:32 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
+      "link": "https://coinpost.jp/?p=753659",
+      "pubDate": "Fri, 25 Dec 2026 08:05:59 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
+      "link": "https://coinpost.jp/?p=753638",
+      "pubDate": "Fri, 25 Dec 2026 07:40:36 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "日銀の植田総裁、AI動向を利上げ判断の点検ポイントに　サイバー脅威も指摘",
+      "link": "https://coinpost.jp/?p=753639",
+      "pubDate": "Fri, 25 Dec 2026 07:05:39 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
+      "link": "https://coinpost.jp/?p=753640",
+      "pubDate": "Fri, 25 Dec 2026 06:40:42 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮想通貨ウォレット接続サービスWalletConnectに不正アクセス、決済利用者の個人情報が対象に",
+      "link": "https://coinpost.jp/?p=753641",
+      "pubDate": "Fri, 25 Dec 2026 06:20:44 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
+      "link": "https://coinpost.jp/?p=753642",
+      "pubDate": "Fri, 25 Dec 2026 06:00:46 +0900"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Ethereum’s 28% Recovery Faces Headwinds From Weak Institutional Demand",
+      "link": "https://www.investing.com/analysis/ethereums-28-recovery-faces-headwinds-from-weak-institutional-demand-200694239",
+      "pubDate": "Dec 24, 2026 20:43 GMT"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin’s Path to $55,939 Hinges on Breaking Persistent $50,000 Resistance",
+      "link": "https://www.investing.com/analysis/bitcoins-path-to-55939-hinges-on-breaking-persistent-50000-resistance-200694235",
+      "pubDate": "Dec 24, 2026 19:36 GMT"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
+      "link": "https://coinpost.jp/?p=753632",
+      "pubDate": "Fri, 25 Dec 2026 04:00:13 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "【12/24話題】暗号資産評価方法が確定申告書類で届出可能に、ウクライナで暗号資産法が成立、XRPレジャーの耐量子対応計画が前倒しなど（音声ニュース）",
+      "link": "https://www.neweconomy.jp/posts/636867",
+      "pubDate": "Thu, 24 Dec 2026 10:23:59 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000"
+    }
+  ]
+}
