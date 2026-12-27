@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-27",
+  "seoTitle": "暗号資産市場の最新動向と分析",
+  "seoDescription": "本日は暗号資産市場の地合いや主要トピックを整理し、次に確認すべきポイントを明確にします。",
+  "article": "## 1分で読める結論\n暗号資産市場は依然として不安定で、特にビットコインに関する量子攻撃のリスクが高まっている。主要コインの中ではZECが急騰し、他のコインは厳しい状況が続いている。市場全体の淘汰が進む中で、今後の動向に注目が必要である。\n\n## 今日の暗号資産市場の地合い\n本日の市場は全体的に弱含みで、特にビットコインに対する投資家の懸念が強い。量子攻撃のリスクが指摘されており、これに対する対策が求められている。また、仮想通貨の上位100銘柄の中で、1年間で上昇したのはわずか12銘柄のみという報告もあり、市場の淘汰が進行中である。\n\n## 今日の主要トピック3つ\n1. **量子攻撃のリスク**: ビットコインの289アドレスに27%が集中しており、今後の攻撃リスクが指摘されている。\n2. **ZECの急騰**: Zcashが急騰しており、その理由や今後の動向が注目されている。\n3. **仮想通貨ETFの税制改正**: 日本政府が暗号資産ETFをNISA成長投資枠から除外する方針を決定した。\n\n## メインコインの整理\n- **ビットコイン (BTC)**: 量子攻撃のリスクが指摘されており、投資家の警戒感が高まっている。過去のパフォーマンスに基づくと、年末に強い動きは見られないとの見解も。\n- **イーサリアム (ETH)**: 特に新しい動きは見られないが、DeFi市場での位置付けに影響が出る可能性がある。\n- **Zcash (ZEC)**: 急騰の背景には市場の特異な動きがあり、今後の動向が注目される。\n\n## 個別プロジェクトの進捗\n- **SBI**: 海外投資家向けに円建てMMFをブロックチェーン上で提供する計画を発表。これは新たな資金流入の可能性を示唆している。\n- **日本の電力会社**: ビットコインマイナー事業を売却したが、新たなビジネスモデルとして温泉事業が注目されている。\n\n## 今日の要約から見える示唆\n市場の不安定さが続く中、特に量子攻撃に関するリスク管理が急務である。また、ZECの急騰は短期的な戦略として注視する必要がある。政府の税制改正は日本国内の投資活動に影響を与える可能性があるため、関連情報を集めることが重要である。\n\n## 次に確認すべきこと\n- 量子攻撃に対する具体的な対策や業界の動向。\n- ZECの急騰の背景および今後の価格動向。\n- 日本政府の税制改正が実際に市場に与える影響。\n\n## 今日の結論\n暗号資産市場は厳しい状況が続いているが、特定のプロジェクトやコインには短期的なチャンスが存在する。特に量子攻撃のリスクや税制改正に対する理解を深めることが、今後の投資戦略において重要である。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ　",
+      "link": "https://coinpost.jp/?p=753682",
+      "pubDate": "Sun, 27 Dec 2026 09:25:10 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin 2027 Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+      "link": "https://www.investing.com/analysis/bitcoin-2027-outlook-ai-security-narrative-set-to-weigh-throughout-q1-200694124",
+      "pubDate": "Dec 26, 2026 10:05 GMT"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+      "link": "https://coinpost.jp/?p=753923",
+      "pubDate": "Sat, 26 Dec 2026 16:00:31 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ　淘汰進む＝レポート",
+      "link": "https://coinpost.jp/?p=753914",
+      "pubDate": "Sat, 26 Dec 2026 11:25:35 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+      "link": "https://coinpost.jp/?p=753898",
+      "pubDate": "Sat, 26 Dec 2026 09:00:28 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "JPモルガンのストラテジー株保有、9カ月で7割増も強気とは限らず",
+      "link": "https://coinpost.jp/?p=753900",
+      "pubDate": "Sat, 26 Dec 2026 07:40:32 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
+      "link": "https://coinpost.jp/?p=753901",
+      "pubDate": "Sat, 26 Dec 2026 07:15:33 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+      "link": "https://coinpost.jp/?p=753902",
+      "pubDate": "Sat, 26 Dec 2026 06:15:40 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "高市首相、優先度の高い政府システムに2031年までの量子コンピュータ対策を指示",
+      "link": "https://coinpost.jp/?p=753897",
+      "pubDate": "Sat, 26 Dec 2026 05:55:19 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000"
+    }
+  ]
+}

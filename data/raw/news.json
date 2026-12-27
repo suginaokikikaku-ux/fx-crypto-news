@@ -1,5 +1,77 @@
 [
   {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ　",
+    "link": "https://coinpost.jp/?p=753682",
+    "pubDate": "Sun, 27 Dec 2026 09:25:10 +0900"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "macro",
+    "market": "global",
+    "lang": "en",
+    "title": "Which Assets Could Thrive in 2027?",
+    "link": "https://www.investing.com/analysis/which-assets-could-thrive-in-2027-200694255",
+    "pubDate": "Dec 26, 2026 10:26 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "fx",
+    "market": "global",
+    "lang": "en",
+    "title": "10 Potential Market Surprises That Could Define 2027",
+    "link": "https://www.investing.com/analysis/10-surprises-for-2027-200693996",
+    "pubDate": "Dec 26, 2026 10:12 GMT"
+  },
+  {
+    "source": "Investing",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "Bitcoin 2027 Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+    "link": "https://www.investing.com/analysis/bitcoin-2027-outlook-ai-security-narrative-set-to-weigh-throughout-q1-200694124",
+    "pubDate": "Dec 26, 2026 10:05 GMT"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+    "link": "https://coinpost.jp/?p=753923",
+    "pubDate": "Sat, 26 Dec 2026 16:00:31 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ　淘汰進む＝レポート",
+    "link": "https://coinpost.jp/?p=753914",
+    "pubDate": "Sat, 26 Dec 2026 11:25:35 +0900"
+  },
+  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -135,15 +207,6 @@
     "pubDate": "Fri, 25 Dec 2026 22:20:55 +0900"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も　仮想通貨の冬は続くと予想",
-    "link": "https://coinpost.jp/?p=753808",
-    "pubDate": "Fri, 25 Dec 2026 22:00:36 +0900"
-  },
-  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -189,24 +252,6 @@
     "pubDate": "Dec 25, 2026 11:36 GMT"
   },
   {
-    "source": "Investing",
-    "category": "macro",
-    "market": "global",
-    "lang": "en",
-    "title": "Which Assets Could Thrive in 2027?",
-    "link": "https://www.investing.com/analysis/which-assets-could-thrive-in-2027-200694255",
-    "pubDate": "Dec 25, 2026 11:35 GMT"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-    "link": "https://coinpost.jp/?p=753656",
-    "pubDate": "Fri, 25 Dec 2026 20:30:52 +0900"
-  },
-  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -232,15 +277,6 @@
     "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
     "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
     "pubDate": "Fri, 25 Dec 2026 09:37:58 +0000"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "enish、暗号資産トレジャリー事業を終了へ　量子懸念と資金確保で",
-    "link": "https://coinpost.jp/?p=753888",
-    "pubDate": "Fri, 25 Dec 2026 18:34:18 +0900"
   },
   {
     "source": "Investing",
@@ -279,15 +315,6 @@
     "pubDate": "Dec 25, 2026 08:43 GMT"
   },
   {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-    "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-    "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
-  },
-  {
     "source": "あたらしい経済",
     "category": "crypto",
     "market": "jp",
@@ -295,15 +322,6 @@
     "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
     "link": "https://www.neweconomy.jp/posts/637149",
     "pubDate": "Fri, 25 Dec 2026 06:27:41 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-    "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-    "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000"
   },
   {
     "source": "あたらしい経済",
@@ -421,15 +439,6 @@
     "title": "EUR/USD Analysis: Falling Energy Prices Support Euro Recovery",
     "link": "https://www.investing.com/analysis/eurusd-analysis-falling-energy-prices-support-euro-recovery-200694238",
     "pubDate": "Dec 24, 2026 20:12 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "AMD’s Helios Expansion Tests Its Ability to Challenge Nvidia’s AI Dominance",
-    "link": "https://www.investing.com/analysis/amds-helios-expansion-tests-its-ability-to-challenge-nvidias-ai-dominance-200694237",
-    "pubDate": "Dec 24, 2026 19:58 GMT"
   },
   {
     "source": "Investing",
@@ -568,12 +577,12 @@
   },
   {
     "source": "Investing",
-    "category": "fx",
+    "category": "stocks",
     "market": "global",
     "lang": "en",
-    "title": "USD/JPY Remains Near 162 as US Rate Advantage Limits Yen Recovery",
-    "link": "https://www.investing.com/analysis/usdjpy-remains-near-162-as-us-rate-advantage-limits-yen-recovery-200694078",
-    "pubDate": "Dec 22, 2026 09:37 GMT"
+    "title": "The Nasdaq: Déjà Vu From 1998?",
+    "link": "https://www.investing.com/analysis/the-nasdaq-deja-vu-from-1998-200694054",
+    "pubDate": "Dec 22, 2026 07:50 GMT"
   },
   {
     "source": "Investing",
@@ -619,15 +628,6 @@
     "title": "Bitcoin Still Enjoys Mega Whales’ Support While Fundamentals Still Pressuring",
     "link": "https://www.investing.com/analysis/bitcoin-still-enjoys-mega-whales-support-while-fundamentals-still-pressuring-200693744",
     "pubDate": "Dec 17, 2026 07:32 GMT"
-  },
-  {
-    "source": "Investing",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Bitcoin’s Declining Momentum Puts $41K Support and $30K Risk in Focus",
-    "link": "https://www.investing.com/analysis/bitcoins-declining-momentum-puts-41k-support-and-30k-risk-in-focus-200693701",
-    "pubDate": "Dec 16, 2026 16:24 GMT"
   },
   {
     "source": "Investing",
