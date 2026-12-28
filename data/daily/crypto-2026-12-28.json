@@ -1,0 +1,169 @@
+{
+  "type": "crypto",
+  "date": "2026-12-28",
+  "seoTitle": "暗号資産市場の最新動向と分析（2026年12月28日）",
+  "seoDescription": "2026年12月28日の暗号資産市場を分析。主要コインの動向や個別プロジェクトの進捗を詳しく解説します。",
+  "article": "## 1分で読める結論\n2026年12月28日の暗号資産市場では、ビットコインが弱気相場にあり、特に量子脅威に対する懸念が高まっています。グーグルとジェミニの暗号解読利用制限が市場に影響を与え、AI技術への注目が集まっています。\n\n## 今日の暗号資産市場の地合い\n市場全体は弱気な地合いが続いており、特にビットコインは過去最長の弱気相場に突入しています。複数の要因が影響を及ぼしており、特に暗号解読技術への懸念が高まり、投資家の心理にも影響を与えています。市場のボラティリティは依然として高く、注目すべきポイントがいくつかあります。\n\n## 今日の主要トピック3つ\n1. **グーグル、ジェミニの暗号解読利用を制限**: グーグルがジェミニとの提携において暗号解読技術の利用制限を発表。これにより、AI業界の動向が暗号資産市場に影響を与える可能性がある。\n2. **コインベース幹部がサトシ・ナカモトの正体に迫る**: コインベースの幹部がサトシ・ナカモトの正体に関する新たな手がかりを検証中。今後の展開が注目される。\n3. **ビットコインの弱気相場が過去最長に**: ビットコインが最高値から425日経過し、過去最長の弱気相場に突入。この背景には市場の不透明感が強く影響している。\n\n## メインコインの整理\n- **ビットコイン**: 現在、過去最長の弱気相場にあり、投資家の不安が影響している。\n- **イーサリアム**: 特に大きなニュースはないが、DeFi市場の動向が引き続き注目されている。\n- **その他の主要コイン**: 市場全体が停滞している中で、上位100銘柄の中でわずか12銘柄のみが過去1年で上昇している。\n\n## 個別プロジェクトの進捗\n- **量子攻撃リスク**: ビットコインの289アドレスに27％が集中しており、量子攻撃のリスクがさらに高まっている。\n- **コインベースの流出問題**: コインベースからの少額出金が8月から続いており、事前準備の可能性が指摘されている。\n\n## 今日の要約から見える示唆\n市場は依然として不安定であり、特に量子脅威や暗号解読に関する議論が今後の動向に大きな影響を与える可能性がある。投資家は、テクノロジーの進化とその影響に注意を払う必要がある。\n\n## 次に確認すべきこと\n- AIや暗号解読技術に関する新たな発表や規制の動き。\n- ビットコインの動向とそれに連動する他の主要コインの反応。\n- コインベースの流出問題が市場に与える影響。\n\n## 今日の結論\n暗号資産市場は依然として弱気相場であり、特にビットコインの動向に注目が集まっています。テクノロジーの進化が市場に与える影響を引き続き観察し、投資判断に役立てることが重要です。",
+  "meta": {
+    "sources": [
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "グーグル、ジェミニの暗号解読利用を制限　米AI大手3社の対応出そろう",
+      "link": "https://coinpost.jp/?p=753945",
+      "pubDate": "Mon, 28 Dec 2026 10:41:19 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "コインベース幹部、サトシ・ナカモトの正体に迫る手がかりの一つを検証",
+      "link": "https://coinpost.jp/?p=753939",
+      "pubDate": "Mon, 28 Dec 2026 10:00:59 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、27年に8万ドル台後半も　過去サイクル分析＝アナリスト",
+      "link": "https://coinpost.jp/?p=753934",
+      "pubDate": "Mon, 28 Dec 2026 08:55:17 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
+      "link": "https://coinpost.jp/?p=753931",
+      "pubDate": "Mon, 28 Dec 2026 08:03:53 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "コインベース流出、8月から少額出金　事前準備の可能性＝分析",
+      "link": "https://coinpost.jp/?p=753927",
+      "pubDate": "Mon, 28 Dec 2026 07:31:39 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "How to talk to journalists: State of Crypto ",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=753858",
+      "pubDate": "Sun, 27 Dec 2026 11:30:15 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ　",
+      "link": "https://coinpost.jp/?p=753682",
+      "pubDate": "Sun, 27 Dec 2026 09:25:10 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin 2027 Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+      "link": "https://www.investing.com/analysis/bitcoin-2027-outlook-ai-security-narrative-set-to-weigh-throughout-q1-200694124",
+      "pubDate": "Dec 26, 2026 10:05 GMT"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+      "link": "https://coinpost.jp/?p=753923",
+      "pubDate": "Sat, 26 Dec 2026 16:00:31 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ　淘汰進む＝レポート",
+      "link": "https://coinpost.jp/?p=753914",
+      "pubDate": "Sat, 26 Dec 2026 11:25:35 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+      "link": "https://coinpost.jp/?p=753898",
+      "pubDate": "Sat, 26 Dec 2026 09:00:28 +0900"
+    }
+  ]
+}
