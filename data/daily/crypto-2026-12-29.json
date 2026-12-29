@@ -1,0 +1,170 @@
+{
+  "type": "crypto",
+  "date": "2026-12-29",
+  "seoTitle": "暗号資産市場の最新動向と分析",
+  "seoDescription": "今日の暗号資産市場の地合いや主要コインの動向、注目プロジェクトの進捗について詳しく解説します。",
+  "article": "## 1分で読める結論\n今日の暗号資産市場は、ビットコインの出来高増加や、米国の軍事動向による影響が見られる。韓国の耐量子移行計画や、特定のプロジェクトにおけるトークンの機能分化が注目されている。今後は市場の需給動向とプロジェクトの進捗に注意が必要。\n\n## 今日の暗号資産市場の地合い\nビットコインは出来高が増加しているが、需給バランスに警戒感が漂っている。特に、米国の軍事行動が市場に影響を及ぼし、リスク回避の動きが見られる。全体としては、投資家の慎重な姿勢が強まっている。\n\n## 今日の主要トピック3つ\n1. **ビットコイン現物出来高が74%増**：7月比での増加が報告されているが、需要回復の確証は薄い。\n2. **韓国金融委の耐量子移行計画**：仮想通貨業者は2027年第4四半期から移行を開始する予定であり、業界全体に影響が及ぶ。\n3. **米国の軍事行動が市場に影響**：キューバに対する軍事攻撃がビットコインや金の価格に影響を与え、投資家のリスク感情が高まっている。\n\n## メインコインの整理\n- **ビットコイン**：出来高が増加しているが、需給が不安定であることを考慮する必要がある。市場の反発が見られるが、長期的なトレンドには慎重な見極めが必要。\n- **イーサリアム**：Lidoが400百万ドル相当のイーサリアムを移動させ、ステーキングリターンの減少に対応している。これは流動性や市場の健全性に影響を与える可能性がある。\n\n## 個別プロジェクトの進捗\n- **インセンティバイズ**：トークンの機能を24に分類した分析が発表され、プロジェクトの透明性や機能性が向上していることが示されている。これは投資家の信頼を高める要因となる。\n- **米国SECの提案**：暗号資産のトークン化がブローカーアカウントに導入される可能性があり、これが今後の市場の流動性や規制環境に影響を与える。\n\n## 今日の要約から見える示唆\n市場はリスクに敏感であり、外部要因（特に地政学的リスク）が暗号資産の価格に直接的な影響を与える。プロジェクトの進捗と規制の動向を注視することが重要である。\n\n## 次に確認すべきこと\n- ビットコインやイーサリアムの出来高や価格動向を引き続き追跡し、需給バランスを確認する。\n- 韓国の耐量子移行計画の進捗とその影響を注視する。\n- 米国の軍事行動に関する報道や市場の反応をウォッチし、リスク管理を行う。\n\n## 今日の結論\n暗号資産市場は地政学的リスクとプロジェクトの進捗によって変動している。引き続き需給や外部要因に注意を払い、各プロジェクトの動向を把握することが求められる。",
+  "meta": {
+    "sources": [
+      "あたらしい経済",
+      "CoinPost",
+      "CoinDesk",
+      "Investing"
+    ],
+    "categories": [
+      "crypto"
+    ],
+    "newsCount": 15,
+    "basicsLinks": [
+      {
+        "title": "暗号通貨とは？",
+        "url": "../basics/crypto/what-is-crypto.html"
+      },
+      {
+        "title": "ブロックチェーンとは？",
+        "url": "../basics/crypto/what-is-blockchain.html"
+      },
+      {
+        "title": "暗号資産プロジェクトの見方",
+        "url": "../basics/crypto/how-to-read-projects.html"
+      }
+    ]
+  },
+  "news": [
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "インセンティバイズの解剖。トークンを機能で24にタイプ分け（「そうだったのかブロックチェーン Ep.30」内田善彦・酒井勇也・大津賀新也）",
+      "link": "https://www.neweconomy.jp/features/sbc/637424",
+      "pubDate": "Tue, 29 Dec 2026 03:00:06 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "米ライトストラテジー、株価1ドル割れでナスダックから不適合通知",
+      "link": "https://coinpost.jp/?p=754007",
+      "pubDate": "Tue, 29 Dec 2026 12:00:03 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン現物出来高、7月比74％増　需要回復とは限らず＝アナリスト",
+      "link": "https://coinpost.jp/?p=754000",
+      "pubDate": "Tue, 29 Dec 2026 10:30:27 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
+      "link": "https://coinpost.jp/?p=753989",
+      "pubDate": "Tue, 29 Dec 2026 10:00:45 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ストラテジー、ビットコイン購入を見送り　ストライブは94BTC追加",
+      "link": "https://coinpost.jp/?p=753994",
+      "pubDate": "Tue, 29 Dec 2026 09:26:26 +0900"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "韓国金融委、耐量子移行計画を発表　仮想通貨業者は27年4Qから移行へ",
+      "link": "https://coinpost.jp/?p=753984",
+      "pubDate": "Tue, 29 Dec 2026 09:04:56 +0900"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "pubDate": "Mon, 28 Dec 2026 20:34:24 +0000"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "The Fed Still Has to Answer the Stablecoin Yield Question",
+      "link": "https://www.investing.com/analysis/the-fed-still-has-to-answer-the-stablecoin-yield-question-200694342",
+      "pubDate": "Dec 28, 2026 13:28 GMT"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "pubDate": "Mon, 28 Dec 2026 10:20:49 +0000"
+    },
+    {
+      "source": "Investing",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Bitcoin Falls Below $48,500: Why ETF Inflows Have Not Reversed the Trend",
+      "link": "https://www.investing.com/analysis/bitcoin-falls-below-48500-why-etf-inflows-have-not-reversed-the-trend-200694323",
+      "pubDate": "Dec 28, 2026 08:49 GMT"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "pubDate": "Mon, 28 Dec 2026 08:35:30 +0000"
+    },
+    {
+      "source": "あたらしい経済",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "ビットコイン市場は急反発、米中貿易休戦の延長やAI等の暗号解読へ警戒感の後退、大型オプション満期に伴う需給も意識され（仮想通貨市場レポート 12/28 号）",
+      "link": "https://www.neweconomy.jp/features/sbivct/637346",
+      "pubDate": "Mon, 28 Dec 2026 08:20:57 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "category": "crypto",
+      "market": "global",
+      "lang": "en",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "pubDate": "Mon, 28 Dec 2026 07:07:51 +0000"
+    },
+    {
+      "source": "CoinPost",
+      "category": "crypto",
+      "market": "jp",
+      "lang": "ja",
+      "title": "野村、仮想通貨子会社レーザー・デジタルを英社に売却へ＝日経",
+      "link": "https://coinpost.jp/?p=753978",
+      "pubDate": "Mon, 28 Dec 2026 15:36:26 +0900"
+    }
+  ]
+}
