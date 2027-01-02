@@ -1,21 +1,102 @@
 [
   {
-    "source": "CoinPost",
+    "source": "CoinDesk",
     "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "量子対策加速の2026年　仮想通貨の時価総額トップ20、過去9年間における順位変動は",
-    "link": "https://coinpost.jp/?p=753448",
-    "pubDate": "Fri, 01 Jan 2027 11:00:50 +0900"
+    "market": "global",
+    "lang": "en",
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "pubDate": "Sat, 02 Jan 2027 02:25:08 +0000"
   },
   {
     "source": "CoinPost",
     "category": "crypto",
     "market": "jp",
     "lang": "ja",
-    "title": "a16zが展望する2027年、AIエージェント経済と暗号技術の進化",
-    "link": "https://coinpost.jp/?p=752771",
-    "pubDate": "Fri, 01 Jan 2027 09:00:16 +0900"
+    "title": "Delphi Digitalの2027年見通し　上半期は「リスクオフ」、長期は通貨価値希薄に注目",
+    "link": "https://coinpost.jp/?p=751315",
+    "pubDate": "Sat, 02 Jan 2027 11:00:22 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
+    "link": "https://coinpost.jp/?p=754082",
+    "pubDate": "Sat, 02 Jan 2027 08:00:16 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計",
+    "link": "https://coinpost.jp/?p=754075",
+    "pubDate": "Sat, 02 Jan 2027 07:40:00 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "イーサリアム、2027年上半期の導入を目指す量子対策の負荷試験を開始",
+    "link": "https://coinpost.jp/?p=754076",
+    "pubDate": "Sat, 02 Jan 2027 06:50:02 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
+    "link": "https://coinpost.jp/?p=754077",
+    "pubDate": "Sat, 02 Jan 2027 06:40:04 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
+    "link": "https://coinpost.jp/?p=754078",
+    "pubDate": "Sat, 02 Jan 2027 06:20:06 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+    "link": "https://coinpost.jp/?p=754079",
+    "pubDate": "Sat, 02 Jan 2027 05:50:08 +0900"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "pubDate": "Fri, 01 Jan 2027 16:13:16 +0000"
+  },
+  {
+    "source": "CoinDesk",
+    "category": "crypto",
+    "market": "global",
+    "lang": "en",
+    "title": "10 outrageous forecasts for 2027",
+    "link": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+    "pubDate": "Fri, 01 Jan 2027 15:46:53 +0000"
+  },
+  {
+    "source": "Investing",
+    "category": "stocks",
+    "market": "global",
+    "lang": "en",
+    "title": "10 Potential Short-Selling Opportunities for 2027",
+    "link": "https://www.investing.com/analysis/10-potential-shortselling-opportunities-for-2027-200694517",
+    "pubDate": "Jan 01, 2027 09:48 GMT"
   },
   {
     "source": "Investing",
@@ -24,7 +105,34 @@
     "lang": "en",
     "title": "Think Your Portfolio Is Diversified? These 3 ETFs Could Fill the Gaps",
     "link": "https://www.investing.com/analysis/think-your-portfolio-is-diversified-these-3-etfs-could-fill-the-gaps-200694515",
-    "pubDate": "Dec 31, 2026 16:10 GMT"
+    "pubDate": "Jan 01, 2027 09:29 GMT"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
+    "link": "https://coinpost.jp/?p=750862",
+    "pubDate": "Fri, 01 Jan 2027 14:00:20 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI",
+    "link": "https://coinpost.jp/?p=753899",
+    "pubDate": "Fri, 01 Jan 2027 12:15:30 +0900"
+  },
+  {
+    "source": "CoinPost",
+    "category": "crypto",
+    "market": "jp",
+    "lang": "ja",
+    "title": "量子対策加速の2026年　仮想通貨の時価総額トップ20、過去9年間における順位変動は",
+    "link": "https://coinpost.jp/?p=753448",
+    "pubDate": "Fri, 01 Jan 2027 11:00:50 +0900"
   },
   {
     "source": "Investing",
@@ -145,15 +253,6 @@
   },
   {
     "source": "Investing",
-    "category": "stocks",
-    "market": "global",
-    "lang": "en",
-    "title": "This 13.8% Dividend Is Finally on Sale, and We’ve Waited Since 2018",
-    "link": "https://www.investing.com/analysis/this-138-dividend-is-finally-on-sale-and-weve-waited-since-2018-200694503",
-    "pubDate": "Dec 31, 2026 10:41 GMT"
-  },
-  {
-    "source": "Investing",
     "category": "macro",
     "market": "global",
     "lang": "en",
@@ -198,15 +297,6 @@
     "pubDate": "Dec 31, 2026 05:55 GMT"
   },
   {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
-    "link": "https://coinpost.jp/?p=752740",
-    "pubDate": "Thu, 31 Dec 2026 14:00:24 +0900"
-  },
-  {
     "source": "CoinDesk",
     "category": "crypto",
     "market": "global",
@@ -214,42 +304,6 @@
     "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
     "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
     "pubDate": "Thu, 31 Dec 2026 04:39:51 +0000"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ビットコイン5万ドル台回復、量子対策案で最大の対立点が解消へ",
-    "link": "https://coinpost.jp/?p=754044",
-    "pubDate": "Thu, 31 Dec 2026 11:20:23 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "量子対策加速の2026年、仮想通貨市場を重要ニュースから振り返る",
-    "link": "https://coinpost.jp/?p=752850",
-    "pubDate": "Thu, 31 Dec 2026 11:00:44 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に　ビットコインの方式も早期移行対象",
-    "link": "https://coinpost.jp/?p=754045",
-    "pubDate": "Thu, 31 Dec 2026 10:50:33 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "ブラックロック、2027年はAI活用企業に注目　ビットコインと金の分散効果に疑問符",
-    "link": "https://coinpost.jp/?p=750517",
-    "pubDate": "Thu, 31 Dec 2026 09:00:12 +0900"
   },
   {
     "source": "CoinDesk",
@@ -270,15 +324,6 @@
     "pubDate": "Wed, 30 Dec 2026 19:32:04 +0000"
   },
   {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "New York says new stablecoin regime meets GENIUS Act standards",
-    "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-    "pubDate": "Wed, 30 Dec 2026 16:47:55 +0000"
-  },
-  {
     "source": "Investing",
     "category": "macro",
     "market": "global",
@@ -286,24 +331,6 @@
     "title": "Alternative Asset Managers Face a Cash Conversion Test in 2027",
     "link": "https://www.investing.com/analysis/alternative-asset-managers-face-a-cash-conversion-test-in-2027-200694453",
     "pubDate": "Dec 30, 2026 15:34 GMT"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-    "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-    "pubDate": "Wed, 30 Dec 2026 15:11:40 +0000"
-  },
-  {
-    "source": "CoinDesk",
-    "category": "crypto",
-    "market": "global",
-    "lang": "en",
-    "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-    "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000"
   },
   {
     "source": "Investing",
@@ -493,33 +520,6 @@
     "title": "米ビットコイン現物ETF、初の年間純流出となる見通し。年初来約75.3億ドル純流出",
     "link": "https://www.neweconomy.jp/posts/637622",
     "pubDate": "Wed, 30 Dec 2026 05:21:35 +0000"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "モルガン・スタンレーの2027年見通し、AI投資の収益化とインフレが焦点",
-    "link": "https://coinpost.jp/?p=752432",
-    "pubDate": "Wed, 30 Dec 2026 14:00:43 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
-    "link": "https://coinpost.jp/?p=753103",
-    "pubDate": "Wed, 30 Dec 2026 11:00:54 +0900"
-  },
-  {
-    "source": "CoinPost",
-    "category": "crypto",
-    "market": "jp",
-    "lang": "ja",
-    "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
-    "link": "https://coinpost.jp/?p=750466",
-    "pubDate": "Wed, 30 Dec 2026 09:00:07 +0900"
   },
   {
     "source": "Investing",
